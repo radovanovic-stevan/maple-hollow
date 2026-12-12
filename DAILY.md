@@ -2,7 +2,10 @@
 
 Maple Hollow lives one day of the 1960s for every real day. Day 1 was Monday, December 12, 1966,
 shown on the real date December 12, 2026. Day N is the date `1966-12-12 + (N - 1)` and is shown on
-the real date `2026-12-12 + (N - 1)`. A scheduled Claude routine writes each new day ahead of time.
+the real date `2026-12-12 + (N - 1)`, in UTC. The page runs in real time on the UTC clock: a visitor at
+6 p.m. UTC sees 6 p.m. in town, with no way to speed up or look at another day. A day written ahead of time
+stays hidden until its UTC date comes. If a day is missing, the page shows an ordinary routine day with no
+news until the file appears. A scheduled Claude routine writes each new day ahead of time.
 These are its instructions.
 
 ## What one run does

@@ -5,15 +5,16 @@ A small Ohio town in the winter of 1966, drawn as isometric pixel art, one day a
 **Live:** https://radovanovic-stevan.github.io/maple-hollow/
 
 Day 1 is Monday, December 12, 1966, and it opened on the real date December 12, 2026. Every real
-day after that, the town lives the next day of 1966 (and then 1967, and so on). Each day has the real
+day after that (in UTC), the town lives the next day of 1966 (and then 1967, and so on). Each day has the real
 news from that date, the real number one song on the radio, the real television schedule and a real
 picture at the Strand. The town and its 37 residents are made up.
 
 - **Look inside.** Every house and shop has rooms and furniture. Point at a building to open it up, or
   press **See inside** to take the walls off the whole town.
 - **Follow anyone.** Click a person (or pick them from **Residents**) to follow them and see their day.
-- **Read the log.** **Town log** lists every day since Day 1. Any past day can be watched again.
-- **Live by default.** The clock matches yours. Switch to 1, 5 or 15 town minutes a second to speed up.
+- **Read the log.** **Town log** lists every day since Day 1, so you can catch up on everything that happened.
+- **Always live.** The town clock is UTC, in real time, the same for everyone. Visit at 6 p.m. UTC and you see
+  6 p.m. in Maple Hollow. There is no fast-forward and no peeking at tomorrow.
 
 ## How it works
 
@@ -42,8 +43,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 node tools/check.cjs          # validates the days, runs a whole day headless, saves screenshots to shots/
 ```
 
-URL options: `?day=3` or `?date=1966-12-14` to watch a past day, `?t=19:30` to start at a time,
-`?speed=15`, `?inside=1`.
+`node tools/check.cjs 1966-12-14` checks a given day. The page itself has no options: it always shows today, now.
 
 ## The residents
 

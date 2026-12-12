@@ -65,7 +65,7 @@ const server = http.createServer((req, res) => {
   const playwright = loadPlaywright();
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
   const date = args.find((a) => DATE.test(a)) || index.days[index.days.length - 1].date;
-  const base = `http://127.0.0.1:${server.address().port}/?date=${date}`;
+  const base = `http://127.0.0.1:${server.address().port}/`;
   const opts = fs.existsSync("/opt/pw-browsers/chromium") ? { executablePath: "/opt/pw-browsers/chromium" } : {};
   let browser;
   try { browser = await playwright.chromium.launch(opts); } catch { browser = await playwright.chromium.launch(); }
@@ -75,7 +75,9 @@ const server = http.createServer((req, res) => {
   page.on("console", (m) => { if (m.type() === "error" && !/fonts\.g/.test(m.text())) errors.push(`console: ${m.text()}`); });
   page.on("requestfailed", (r) => { if (!/fonts\.g/.test(r.url())) errors.push(`failed to load ${r.url()}`); });
   try {
-    await page.goto(`${base}&t=05:00&speed=pause`);
+    // the page has no URL options; the check freezes the clock on the date through a test hook instead
+    await page.addInitScript(([d, t]) => { window.__MH_TEST = { date: d, t }; }, [date, "05:00"]);
+    await page.goto(base);
     await page.waitForFunction(() => window.__town && (window.__town.ready || window.__town.error), null, { timeout: 20000 });
     const err = await page.evaluate(() => window.__town.error);
     if (err) throw new Error(err);

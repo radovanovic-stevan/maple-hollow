@@ -5,25 +5,21 @@
   const { hm, fmt, hash } = MH.util;
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  const params = new URLSearchParams(location.search);
+  // The town runs on UTC, in real time, for everyone. There is no way to speed it up or visit another day.
+  // tools/check.cjs is the one exception: it sets window.__MH_TEST before the page loads to freeze the
+  // clock on a given date and drive it by hand.
+  const TEST = window.__MH_TEST || null;
 
-  const REAL_START = "2026-12-12";     // the real day the town opened
-  const SPEEDS = [
-    { id: "pause", label: "❚❚", title: "Pause", rate: 0 },
-    { id: "live", label: "Live", title: "Real time, in step with your clock", rate: 1 / 60 },
-    { id: "1", label: "1 min/s", title: "One town minute every second", rate: 1 },
-    { id: "5", label: "5 min/s", title: "Five town minutes every second", rate: 5 },
-    { id: "15", label: "15 min/s", title: "Fifteen town minutes every second", rate: 15 },
-  ];
+  const REAL_START = "2026-12-12";     // the real day the town opened (UTC)
 
-  const state = { index: null, day: null, T: null, S: null, R: null, speed: "live", inside: false, hover: null, hoverB: null, follow: null, selB: null, cam: { x: 0, y: 0 }, scale: 2, ready: false, error: null };
+  const state = { index: null, day: null, T: null, S: null, R: null, frozen: !!TEST, inside: false, hover: null, hoverB: null, follow: null, selB: null, cam: { x: 0, y: 0 }, scale: 2, ready: false, error: null };
   window.__town = state;
 
   // ---------------------------------------------------------------- dates
   const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
   const diffDays = (a, b) => Math.round((new Date(b + "T12:00:00Z") - new Date(a + "T12:00:00Z")) / 864e5);
-  const localISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
-  const localMin = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60; };
+  const utcISO = () => new Date().toISOString().slice(0, 10);
+  const utcMin = () => { const d = new Date(); return d.getUTCHours() * 60 + d.getUTCMinutes() + d.getUTCSeconds() / 60; };
   const longDate = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
   const shortDate = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
   const clock12 = (m) => { m = ((Math.floor(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${((h + 11) % 12) + 1}:${String(mm).padStart(2, "0")} ${h < 12 ? "a.m." : "p.m."}`; };
@@ -34,23 +30,29 @@
     if (!r.ok) throw new Error(`${url}: ${r.status}`);
     return r.json();
   }
-  // which day to show: ?day=N or ?date=YYYY-MM-DD, otherwise the one that matches today's real date
+  // which day to show: the one whose real date is today in UTC. If the routine hasn't written it yet,
+  // the town still lives today's date, just without the day's news ("the paper is late").
   function pickDay(index) {
     const days = index.days;
     if (!days.length) throw new Error("no days yet");
-    const n = diffDays(index.realStart || REAL_START, localISO()) + 1;
+    if (TEST) return { entry: days.find((x) => x.date === TEST.date) || days[days.length - 1] };
+    const n = Math.max(1, diffDays(index.realStart || REAL_START, utcISO()) + 1);
     state.todayN = n;
-    const byNum = params.get("day"), byDate = params.get("date");
-    if (byNum) { const d = days.find((x) => String(x.day) === byNum); if (d) return { entry: d, live: false }; }
-    if (byDate) { const d = days.find((x) => x.date === byDate); if (d) return { entry: d, live: false }; }
     const want = days.find((x) => x.day === n);
-    if (want) return { entry: want, live: true };
-    const latest = days[days.length - 1];
-    return { entry: n > latest.day ? latest : days[0], live: n > latest.day, behind: n > latest.day };
+    if (want) return { entry: want };
+    return { entry: { day: n, date: addDays(index.start, n - 1), late: true } };
   }
 
+  // a day with no file yet: everyone keeps their usual routine for that weekday, the film stays on,
+  // the weather holds, and the news waits for the paper
+  async function lateDay(entry) {
+    const prev = state.index.days.filter((x) => x.day < entry.day).pop();
+    const last = prev ? await getJSON(`days/${prev.date}.json`) : {};
+    const w = Object.assign({}, last.weather || {}, { snowfall: [], note: "", short: (last.weather && last.weather.sky) || "" });
+    return { day: entry.day, date: entry.date, late: true, title: "", weather: w, movie: last.movie || null, tv: [], history: [], talk: { "*": ["Paper's late today.", "Cold one.", "Merry Christmas!"] }, today: {}, visitors: [], world: {} };
+  }
   async function loadDay(entry, startMin) {
-    const day = await getJSON(`days/${entry.date}.json`);
+    const day = entry.late ? await lateDay(entry) : await getJSON(`days/${entry.date}.json`);
     state.day = day;
     state.entry = entry;
     const T = MH.build(day);
@@ -180,17 +182,13 @@
     last = now;
     if (!state.ready) return;
     const { S, T, R } = state;
-    const sp = SPEEDS.find((s) => s.id === state.speed) || SPEEDS[1];
-    if (state.speed === "live" && state.live) {
-      // stay in step with the viewer's clock; a jump (sleep, tab switch) is simply caught up
-      const target = localMin();
-      if (target < S.min - 30) rollover(); else if (target > S.min) { let n = 0; while (S.min < target && n++ < 600) S.update(Math.min(0.5, target - S.min)); }
-    } else if (sp.rate > 0) {
-      let dt = real * sp.rate;
-      while (dt > 0) { const s = Math.min(0.5, dt); S.update(s); dt -= s; }
-      if (S.min >= 1440) rollover();
+    if (!state.frozen) {
+      // stay in step with the UTC clock; a jump (sleep, a background tab) is simply caught up
+      const target = utcMin();
+      if (target < S.min - 30 || utcISO() !== state.realDate) rollover();
+      else if (target > S.min) { let n = 0; while (S.min < target && n++ < 600) S.update(Math.min(0.5, target - S.min)); }
+      if (state.day.late && now - (state.lastPoll || 0) > 10 * 60 * 1000) { state.lastPoll = now; pollLate(); }
     }
-    if (S.min >= 1440) rollover();
     // which buildings are opened up
     const cut = new Set();
     if (state.inside) for (const b of T.buildings) cut.add(b.id);
@@ -325,19 +323,25 @@
     if (d > 0.4) { ctx.fillStyle = "#ffd67a"; ctx.fillRect(bx + 9, by - 9, 3, 3); }
   }
 
-  // ---------------------------------------------------------------- day rollover at midnight
+  // ---------------------------------------------------------------- midnight UTC, and a late paper
   let rolling = false;
   async function rollover() {
     if (rolling) return;
     rolling = true;
     try {
       try { state.index = await getJSON("days/index.json"); } catch {}
-      if (state.live) state.todayN = diffDays(state.index.realStart || REAL_START, localISO()) + 1;
-      const days = state.index.days, i = days.findIndex((x) => x.date === state.entry.date);
-      const next = days[i + 1];
-      if (next) { await loadDay(next, 0); }
-      else { state.S.start(state.speed === "live" ? Math.min(localMin(), 1439) : 0); toast(state.live ? "Tomorrow's paper isn't out yet. The town goes on with today." : "That was the last day so far. Starting it again."); }
+      state.realDate = utcISO();
+      await loadDay(pickDay(state.index).entry, utcMin());
     } catch (e) { console.error(e); } finally { rolling = false; }
+  }
+  // while today's paper is late, look for it every ten minutes and swap it in when it lands
+  async function pollLate() {
+    try {
+      const index = await getJSON("days/index.json");
+      if (!index.days.some((x) => x.day === state.day.day)) return;
+      state.index = index;
+      await loadDay(pickDay(index).entry, utcMin());
+    } catch (e) { console.error(e); }
   }
 
   // ---------------------------------------------------------------- header and controls
@@ -347,16 +351,11 @@
     $("#dayno").textContent = `Day ${day.day}`;
     const w = day.weather || {};
     $("#weather").textContent = [w.high !== undefined ? `${w.high}°/${w.low}°` : "", w.short || w.sky || ""].filter(Boolean).join(" · ");
-    $("#notlive").hidden = state.live && !state.behind;
-    $("#notlive").innerHTML = state.behind
-      ? `The paper for today is late. Showing Day ${entry.day}. <a href="./">Refresh</a> later.`
-      : `You are watching Day ${entry.day}, ${shortDate(entry.date)}. <a href="./">Back to today</a>`;
+    $("#notlive").hidden = !day.late;
+    $("#notlive").textContent = "Today's Courier is late. The town is going about its usual day; the news will show up here when the paper comes.";
     document.title = `Maple Hollow · Day ${day.day} · ${shortDate(day.date)}`;
   }
   function buildControls() {
-    const box = $("#speeds");
-    box.innerHTML = SPEEDS.filter((s) => s.id !== "live" || state.live).map((s) => `<button data-speed="${s.id}" title="${esc(s.title)}">${s.label}</button>`).join("");
-    box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; setSpeed(b.dataset.speed); });
     $("#inside").addEventListener("click", () => { state.inside = !state.inside; $("#inside").classList.toggle("on", state.inside); $("#inside").textContent = state.inside ? "Put the walls back" : "See inside"; });
     $("#zin").addEventListener("click", () => zoom(1));
     $("#zout").addEventListener("click", () => zoom(-1));
@@ -364,18 +363,11 @@
     $("#card-close").addEventListener("click", () => { setFollow(null); state.selB = null; closeCard(); });
     window.addEventListener("keydown", (e) => {
       if (e.target.closest("input,textarea")) return;
-      if (e.key === " ") { e.preventDefault(); setSpeed(state.speed === "pause" ? (state.live ? "live" : "1") : "pause"); }
       if (e.key === "i") $("#inside").click();
       if (e.key === "+" || e.key === "=") zoom(1);
       if (e.key === "-") zoom(-1);
       if (e.key === "Escape") { setFollow(null); state.selB = null; closeCard(); }
     });
-  }
-  function setSpeed(id) {
-    // leaving Live means the clock no longer matches the viewer's; coming back jumps to now
-    if (id === "live" && state.live) { const t = localMin(); if (Math.abs(t - state.S.min) > 1) state.S.start(t); }
-    state.speed = id;
-    for (const b of document.querySelectorAll("#speeds button")) b.classList.toggle("on", b.dataset.speed === id);
   }
   function openTab(id) {
     for (const t of document.querySelectorAll(".tabs button")) t.classList.toggle("on", t.dataset.tab === id);
@@ -390,6 +382,7 @@
     const html = [];
     html.push(`<article class="paper"><div class="masthead">The Maple Hollow Courier</div><div class="dateline">${esc(longDate(d.date))} · Ten cents</div>`);
     if (d.paper) html.push(`<h2>${esc(d.paper.headline)}</h2>${d.paper.sub ? `<p class="sub">${esc(d.paper.sub)}</p>` : ""}`);
+    else html.push(`<p class="sub">The paper hasn't come yet. Check back later today.</p>`);
     html.push(`</article>`);
     if (d.summary) html.push(`<section><h3>In town today</h3><p>${esc(d.summary)}</p>${(d.log || []).length ? `<ul class="townlog">${d.log.map((l) => `<li>${l.at ? `<span class="t">${esc(clock12(hm(l.at)))}</span> ` : ""}${esc(l.text || l)}</li>`).join("")}</ul>` : ""}</section>`);
     if ((d.history || []).length) html.push(`<section><h3>In the news, ${esc(new Date(d.date + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }))}</h3><ul class="news">${d.history.map((h) => `<li>${esc(h.text)}${h.source ? ` <a href="${esc(h.source)}" target="_blank" rel="noopener">source</a>` : ""}</li>`).join("")}</ul></section>`);
@@ -410,13 +403,13 @@
     // days written ahead of time stay hidden until their real day comes
     const upto = Math.max(state.todayN || 0, state.entry.day);
     const days = state.index.days.filter((x) => x.day <= upto).reverse();
-    $("#tab-log").innerHTML = `<p class="muted">Every day in Maple Hollow since Day 1, newest first. Each real day the town moves one day forward.</p>` + days.map((x) => `
+    $("#tab-log").innerHTML = `<p class="muted">Every day in Maple Hollow since Day 1, newest first. Each real day the town moves one day forward.</p>${state.day.late ? `<details class="logday" open><summary><span class="dn">Day ${state.day.day}</span> <span class="dd">${esc(shortDate(state.day.date))}</span><br><span class="dt">Today</span></summary><p class="muted">Waiting on the morning paper.</p></details>` : ""}` + days.map((x) => `
       <details class="logday"${x.date === state.day.date ? " open" : ""}>
         <summary><span class="dn">Day ${x.day}</span> <span class="dd">${esc(shortDate(x.date))}</span><br><span class="dt">${esc(x.title || "")}</span></summary>
         ${x.headline ? `<p class="hl">“${esc(x.headline)}”</p>` : ""}
         ${x.summary ? `<p>${esc(x.summary)}</p>` : ""}
         ${(x.log || []).length ? `<ul>${x.log.map((l) => `<li>${esc(l.text || l)}</li>`).join("")}</ul>` : ""}
-        ${x.date === state.day.date ? `<p class="muted">You are watching this day.</p>` : `<p><a href="?day=${x.day}">Watch this day</a></p>`}
+        ${x.date === state.day.date ? `<p class="muted">Today.</p>` : ""}
       </details>`).join("");
   }
 
@@ -486,7 +479,7 @@
     if (now - lastUi < 400) return;
     lastUi = now;
     const m = state.S.min % 1440;
-    $("#clock").textContent = clock12(m);
+    $("#clock").textContent = `${clock12(m)} UTC`;
     for (const el of document.querySelectorAll("[data-now]")) { const p = state.T.pById[el.dataset.now]; if (p) { const t = p.doing || ""; if (el.textContent !== t) el.textContent = t; } }
     for (const tr of document.querySelectorAll("#tvtable tr")) tr.classList.toggle("on", m >= Number(tr.dataset.at) && m < Number(tr.dataset.end));
     updateCard();
@@ -498,8 +491,10 @@
     for (const p of T.people) if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) out.problems.push(`${p.id} has no position`);
     return out;
   };
-  state.set = function set(min) { state.speed = "pause"; state.S.start(min); };
-  state.run = function run(mins) { let n = mins; while (n > 0) { const s = Math.min(0.5, n); state.S.update(s); n -= s; } return state.S.min; };
+  if (TEST) {
+    state.set = function set(min) { state.S.start(min); };
+    state.run = function run(mins) { let n = mins; while (n > 0) { const s = Math.min(0.5, n); state.S.update(s); n -= s; } return state.S.min; };
+  }
 
   // ---------------------------------------------------------------- start
   async function main() {
@@ -507,14 +502,10 @@
     window.addEventListener("resize", resize);
     try {
       state.index = await getJSON("days/index.json");
+      state.realDate = utcISO();
       const pick = pickDay(state.index);
-      state.live = pick.live; state.behind = !!pick.behind;
-      const t = params.get("t");
-      const start = t ? hm(t) : pick.live ? localMin() : 8 * 60;
       buildControls();
-      await loadDay(pick.entry, start);
-      if (params.get("inside")) $("#inside").click();
-      setSpeed(params.get("speed") || (pick.live && !t ? "live" : "1"));
+      await loadDay(pick.entry, TEST ? hm(TEST.t || "05:00") : utcMin());
       fitScale();
       openTab("today");
       state.ready = true;

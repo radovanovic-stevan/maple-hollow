@@ -6,8 +6,8 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Eddie Lindqvist (Gus and Marge's son) is serving in Vietnam. Marge watches for his letters; the last one said it was ninety degrees there. A letter could arrive any weekday via Hank.
 - The town council meets Thursday, December 15, at Town Hall. Ray needs a quorum. Topic not decided yet (snow plowing on Oak Street would fit).
 - Christmas: most houses have lights up. The Freemans and the Brennans put theirs up on December 11. The Garners, the Pruitts and Hank Dobbs have none yet.
-- The Christmas pageant at First Methodist is Sunday evening, December 18. First rehearsal was Tuesday the 13th. Loretta Freeman is sewing the costumes (shepherds in bathrobes). Susie Kowalski keeps asking to be an angel; Grace hasn't decided. Next rehearsal could be Thursday after school.
-- Irene Kowalski is baking cookies for the Brownie troop bake sale (she skipped coffee at the Whitakers' on Tuesday to bake). The sale could be Saturday the 17th.
+- The Christmas pageant at First Methodist is Sunday evening, December 18. Grace Pike is running rehearsals; Loretta Freeman is sewing costumes; Susie Kowalski wants to be an angel.
+- Irene Kowalski is baking cookies for the Brownie troop bake sale.
 - Marcus Freeman is building a crystal radio.
 - The Strand is showing Fantastic Voyage (from December 12). Change-over day is Friday.
 
@@ -18,5 +18,4 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
-- Day 2 (December 13, 1966): Pentagon confirmed a U.S. pilot is held in China. First pageant rehearsal.
 - Day 1 (December 12, 1966): first day. Wire services switched to the spelling "Vietnam"; Marge read the story twice.
