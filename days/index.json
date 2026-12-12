@@ -1,0 +1,20 @@
+{
+  "town": "Maple Hollow",
+  "realStart": "2026-12-12",
+  "start": "1966-12-12",
+  "days": [
+    {
+      "day": 1,
+      "date": "1966-12-12",
+      "title": "A gray Monday, and the town opens its doors",
+      "headline": "Wire services settle on \"Vietnam\"",
+      "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
+      "log": [
+        "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold.",
+        "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there.",
+        "Flurries started a little before dusk.",
+        "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees."
+      ]
+    }
+  ]
+}

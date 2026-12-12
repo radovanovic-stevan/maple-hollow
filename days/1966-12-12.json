@@ -1,0 +1,79 @@
+{
+  "day": 1,
+  "date": "1966-12-12",
+  "title": "A gray Monday, and the town opens its doors",
+  "weather": {
+    "sky": "overcast", "high": 31, "low": 22, "snow": 0.55,
+    "snowfall": [["16:40", "19:30", 0.35]],
+    "short": "overcast, flurries after four",
+    "note": "Gray and cold, with last week's snow still on the lawns. Flurries came in off the fields a little before dusk and quit after supper. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Wire services settle on \"Vietnam\"",
+    "sub": "The Associated Press and United Press International drop the old \"Viet Nam\" spelling, starting today."
+  },
+  "history": [
+    { "text": "The AP and UPI wire services began spelling the country \"Vietnam\" instead of \"Viet Nam\".", "source": "https://en.wikipedia.org/wiki/December_1966" },
+    { "text": "Eldridge Cleaver was paroled from prison in California, with a staff job waiting at Ramparts magazine. His prison essays became the book Soul on Ice in 1968.", "source": "https://en.wikipedia.org/wiki/Eldridge_Cleaver" },
+    { "text": "The Broadway musical Breakfast at Tiffany's was in previews at the Majestic Theatre. Producer David Merrick closed it after four performances and took out an ad calling the closing \"entirely my fault\".", "source": "https://en.wikipedia.org/wiki/December_1966" },
+    { "text": "A Man for All Seasons, Fred Zinnemann's film of Robert Bolt's play about Sir Thomas More, was released.", "source": "https://www.tcm.com/articles/153084/a-man-for-all-seasons-1966" },
+    { "text": "On Sunday NASA released the first photograph showing nearly the whole disc of the Earth, taken by the ATS-1 satellite from about 23,000 miles up.", "source": "https://en.wikipedia.org/wiki/December_1966" }
+  ],
+  "radio": {
+    "song": "Good Vibrations", "artist": "The Beach Boys",
+    "note": "Number one on the Billboard Hot 100 for the week of December 10, 1966.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Fantastic Voyage",
+    "note": "Raquel Welch and a submarine shrunk small enough to go inside a man. It opened in August and has finally reached the Strand.",
+    "source": "https://www.boxofficemojo.com/title/tt0060397"
+  },
+  "tv": [
+    { "at": "13:30", "end": "14:00", "net": "CBS", "show": "As the World Turns" },
+    { "at": "19:30", "end": "20:00", "net": "NBC", "show": "The Monkees" },
+    { "at": "19:30", "end": "20:00", "net": "CBS", "show": "Gilligan's Island" },
+    { "at": "19:30", "end": "20:30", "net": "ABC", "show": "Iron Horse" },
+    { "at": "20:00", "end": "20:30", "net": "NBC", "show": "I Dream of Jeannie" },
+    { "at": "20:00", "end": "20:30", "net": "CBS", "show": "Run, Buddy, Run" },
+    { "at": "20:30", "end": "21:00", "net": "NBC", "show": "The Roger Miller Show" },
+    { "at": "20:30", "end": "21:00", "net": "CBS", "show": "The Lucy Show" },
+    { "at": "20:30", "end": "21:00", "net": "ABC", "show": "The Rat Patrol" },
+    { "at": "21:00", "end": "22:00", "net": "NBC", "show": "The Road West" },
+    { "at": "21:00", "end": "21:30", "net": "CBS", "show": "The Andy Griffith Show" },
+    { "at": "21:00", "end": "21:30", "net": "ABC", "show": "The Felony Squad" },
+    { "at": "21:30", "end": "22:00", "net": "CBS", "show": "Family Affair" },
+    { "at": "21:30", "end": "22:00", "net": "ABC", "show": "Peyton Place" },
+    { "at": "22:00", "end": "23:00", "net": "NBC", "show": "Run for Your Life" },
+    { "at": "22:00", "end": "22:30", "net": "CBS", "show": "To Tell the Truth" },
+    { "at": "22:00", "end": "23:00", "net": "ABC", "show": "The Big Valley" }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Monday schedule. CBS put To Tell the Truth in the 10 o'clock slot this week, after The Jean Arthur Show was cancelled.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
+  "log": [
+    { "at": "06:00", "text": "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold." },
+    { "at": "08:15", "text": "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there." },
+    { "at": "15:30", "text": "The children walked home from Maple Hollow Elementary with five school days left before Christmas break." },
+    { "at": "16:40", "text": "Flurries started a little before dusk." },
+    { "at": "19:30", "text": "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees." }
+  ],
+  "talk": {
+    "ray": ["Says here it's \"Vietnam\" now, all one word.", "The council meets Thursday. I need a quorum.", "Nice and quiet for a Monday."],
+    "marge": ["One word or two, I just want Eddie home.", "No letter from Eddie today."],
+    "gus": ["Rock salt's selling like hotcakes.", "Eddie's letter said it's ninety degrees over there."],
+    "saul": ["Cough syrup, cough drops, and more cough syrup.", "Ruth says we should see the new picture at the Strand."],
+    "linda": ["Did you hear Good Vibrations? It's the end!", "I'm picking up Good Vibrations on WKYC tonight."],
+    "angela": ["Good Vibrations is number one, I told you!"],
+    "danny": ["Seventy-two papers, and every porch has ice on it.", "Mr. Pruitt tips a dime at Christmas."],
+    "stan": ["Fantastic Voyage, tonight at seven.", "They shrink a submarine. You have to see it."],
+    "bud": ["Raquel Welch, I hear. Inside a man's head, can you imagine?", "Little off the top?"],
+    "hank": ["Christmas cards already. My bag weighs a ton.", "Watch the ice on the Garners' walk."],
+    "clara": ["Five more days, children. Then Christmas break.", "Who can find Vietnam on the globe?"],
+    "kevin": ["Can we watch The Monkees? Please?"],
+    "*": ["Cold one today.", "Smells like more snow.", "Looks like snow.", "Merry Christmas!", "Did you see the lights on the big tree?"]
+  },
+  "today": {},
+  "visitors": [],
+  "world": {}
+}

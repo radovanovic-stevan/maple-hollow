@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maple Hollow</title>
+<meta name="description" content="A small Ohio town in 1966, one day at a time. Every real day the town lives the next day of December 1966 and beyond, with the real news of that date.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6efdc; --ink: #2a2420; --red: #b8352a; --teal: #2a6a6a; --mute: #7a6e62; --line: #d8ccb0; --panel: 400px; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font: 15px/1.45 Archivo, system-ui, sans-serif; }
+  body { display: grid; grid-template-rows: auto 1fr; overflow: hidden; }
+  a { color: var(--red); }
+  header { display: flex; align-items: center; gap: 18px; padding: 8px 16px; background: #fbf6e8; border-bottom: 3px double var(--line); flex-wrap: wrap; }
+  .logo { font: 30px/1 Pacifico, cursive; color: var(--red); text-shadow: 2px 2px 0 #f0d070; margin: 0; white-space: nowrap; }
+  .logo small { display: block; font: 600 10px/1.2 Archivo, sans-serif; color: var(--teal); letter-spacing: 0.18em; text-transform: uppercase; text-shadow: none; margin-top: 9px; }
+  .when { display: flex; flex-direction: column; line-height: 1.2; }
+  .when #date { font: 700 17px "Old Standard TT", Georgia, serif; }
+  .when .row { color: var(--mute); font-size: 13px; }
+  .when #clock { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .spacer { flex: 1; }
+  .controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  button { font: 600 13px Archivo, sans-serif; color: var(--ink); background: #fff; border: 1.5px solid var(--ink); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+  button:hover { background: #fff3cf; }
+  button.on { background: var(--ink); color: #fff6e0; }
+  #inside { background: var(--teal); color: #fff; border-color: var(--teal); }
+  #inside.on { background: var(--red); border-color: var(--red); }
+  #speeds { display: flex; gap: 0; }
+  #speeds button { border-radius: 0; margin-left: -1.5px; }
+  #speeds button:first-child { border-radius: 999px 0 0 999px; margin-left: 0; }
+  #speeds button:last-child { border-radius: 0 999px 999px 0; }
+  main { display: grid; grid-template-columns: 1fr var(--panel); min-height: 0; }
+  .stage { position: relative; min-height: 0; overflow: hidden; background: #0a1024; }
+  #town { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; image-rendering: pixelated; }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: #fff6e0; font: 20px "Old Standard TT", serif; }
+  .zoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .zoom button { width: 36px; height: 36px; padding: 0; font-size: 18px; }
+  #notlive { position: absolute; left: 12px; top: 12px; background: #fff6e0; border: 1.5px solid var(--ink); border-radius: 8px; padding: 6px 10px; font-size: 13px; max-width: 70%; }
+  #toast { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: rgba(40,32,28,0.92); color: #fff6e0; padding: 8px 14px; border-radius: 8px; font-size: 13px; max-width: 80%; }
+  #card { position: absolute; left: 12px; bottom: 12px; width: 330px; max-height: 60%; overflow: auto; background: #fffdf6; border: 1.5px solid var(--ink); border-radius: 10px; padding: 12px 14px; box-shadow: 4px 4px 0 rgba(0,0,0,0.25); }
+  #card h3 { margin: 0 24px 2px 0; font: 700 20px "Old Standard TT", serif; }
+  #card h4 { margin: 10px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--mute); }
+  #card .role { margin: 0 0 6px; color: var(--mute); }
+  #card-close { position: absolute; right: 8px; top: 8px; width: 28px; height: 28px; padding: 0; }
+  .sched { margin: 0; padding: 0; list-style: none; font-size: 13px; }
+  .sched li { padding: 2px 6px; border-radius: 4px; color: var(--mute); }
+  .sched li.cur { background: #fff0b8; color: var(--ink); font-weight: 600; }
+  .t { font-variant-numeric: tabular-nums; color: var(--mute); display: inline-block; min-width: 64px; }
+  aside { border-left: 3px double var(--line); display: flex; flex-direction: column; min-height: 0; background: var(--paper); }
+  .tabs { display: flex; border-bottom: 1.5px solid var(--line); }
+  .tabs button { flex: 1; border: 0; border-radius: 0; background: transparent; padding: 10px 6px; font-size: 14px; border-bottom: 3px solid transparent; }
+  .tabs button.on { color: var(--red); border-bottom-color: var(--red); background: transparent; }
+  .tab { overflow: auto; padding: 12px 16px 40px; flex: 1; }
+  .paper { border: 1.5px solid var(--ink); background: #fbf7ea; padding: 10px 12px; margin-bottom: 12px; box-shadow: 3px 3px 0 rgba(0,0,0,0.15); }
+  .masthead { font: 700 22px "Old Standard TT", serif; text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 4px; }
+  .dateline { font: italic 12px "Old Standard TT", serif; text-align: center; color: var(--mute); border-bottom: 1px solid var(--ink); padding: 2px 0 4px; margin-bottom: 8px; }
+  .paper h2 { font: 700 23px/1.15 "Old Standard TT", serif; margin: 4px 0 6px; text-transform: uppercase; }
+  .paper .sub { font: italic 14px "Old Standard TT", serif; margin: 0; }
+  section h3 { font: 700 13px Archivo, sans-serif; text-transform: uppercase; letter-spacing: 0.12em; color: var(--teal); margin: 16px 0 6px; border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+  section p { margin: 4px 0; }
+  .news, .townlog { margin: 0; padding-left: 18px; }
+  .news li, .townlog li { margin: 4px 0; }
+  .news a, .radio a, section p a { font-size: 12px; }
+  .muted { color: var(--mute); font-size: 13px; }
+  table.tv { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.tv td { padding: 2px 4px; border-bottom: 1px dotted var(--line); }
+  table.tv td.net { font-weight: 700; width: 36px; }
+  table.tv tr.on { background: #fff0b8; }
+  .logday { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .logday summary { cursor: pointer; }
+  .logday .dn { font-weight: 700; color: var(--red); }
+  .logday .dd { color: var(--mute); font-size: 13px; }
+  .logday .dt { font: 700 16px "Old Standard TT", serif; }
+  .logday .hl { font: italic 14px "Old Standard TT", serif; }
+  .logday ul { padding-left: 18px; margin: 4px 0; }
+  .house h4 { margin: 14px 0 4px; font: 700 16px "Old Standard TT", serif; }
+  .who { display: block; width: 100%; text-align: left; border: 0; border-radius: 6px; background: transparent; padding: 4px 6px; font-weight: 400; }
+  .who:hover { background: #fff0b8; }
+  .who .nm { font-weight: 700; }
+  .who .role { color: var(--mute); font-size: 12px; }
+  .who .now { display: block; font-size: 12px; color: var(--teal); }
+  footer { font-size: 12px; color: var(--mute); padding: 8px 16px; border-top: 1px solid var(--line); }
+  @media (max-width: 900px) {
+    body { overflow: auto; display: block; }
+    header { gap: 10px; }
+    .logo { font-size: 24px; }
+    main { display: block; }
+    .stage { height: 62vh; }
+    aside { border-left: 0; border-top: 3px double var(--line); }
+    .tab { overflow: visible; }
+    #card { width: auto; right: 12px; max-height: 50%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1 class="logo">Maple Hollow<small>Richland County, Ohio · one day at a time</small></h1>
+  <div class="when"><span id="date">Loading…</span><span class="row"><span id="dayno"></span> · <span id="clock"></span> · <span id="weather"></span></span></div>
+  <div class="spacer"></div>
+  <div class="controls">
+    <button id="inside" title="Take the walls and roofs off every building (key: I)">See inside</button>
+    <div id="speeds"></div>
+  </div>
+</header>
+<main>
+  <div class="stage">
+    <canvas id="town" aria-label="The town of Maple Hollow"></canvas>
+    <div id="loading">Unfolding the morning paper…</div>
+    <div id="notlive" hidden></div>
+    <div class="zoom"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button></div>
+    <div id="card" hidden><button id="card-close" title="Close">×</button><div id="card-body"></div></div>
+    <div id="toast" hidden></div>
+  </div>
+  <aside>
+    <nav class="tabs"><button data-tab="today">Today</button><button data-tab="log">Town log</button><button data-tab="people">Residents</button></nav>
+    <div class="tab" id="tab-today"></div>
+    <div class="tab" id="tab-log" hidden></div>
+    <div class="tab" id="tab-people" hidden></div>
+    <footer>Maple Hollow is made up. The news, the music, the television and the movies are real and from that very day. Drag to look around, scroll to zoom, click anyone to follow them.</footer>
+  </aside>
+</main>
+<script src="js/world.js"></script>
+<script src="js/people.js"></script>
+<script src="js/town.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
