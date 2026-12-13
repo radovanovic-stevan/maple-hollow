@@ -4,11 +4,12 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 
 ## Ongoing
 - Eddie Lindqvist (Gus and Marge's son) is serving in Vietnam. Marge watches for his letters; the last one said it was ninety degrees there. A letter could arrive any weekday via Hank.
-- The town council meets Thursday, December 15, at Town Hall. Ray needs a quorum. Topic not decided yet (snow plowing on Oak Street would fit).
+- The town council meets Thursday, December 15, at Town Hall. Ray phoned members Wednesday to line up a quorum. Topic not decided yet (snow plowing on Oak Street would fit). Gus put rock salt out by the hardware store door.
 - Christmas: most houses have lights up. The Freemans and the Brennans put theirs up on December 11. The Garners, the Pruitts and Hank Dobbs have none yet.
 - The Christmas pageant at First Methodist is Sunday evening, December 18. First rehearsal was Tuesday the 13th. Loretta Freeman is sewing the costumes (shepherds in bathrobes). Susie Kowalski keeps asking to be an angel; Grace hasn't decided. Next rehearsal could be Thursday after school.
 - Irene Kowalski is baking cookies for the Brownie troop bake sale (she skipped coffee at the Whitakers' on Tuesday to bake). The sale could be Saturday the 17th.
-- Marcus Freeman is building a crystal radio.
+- Marcus Freeman is building a crystal radio; on Wednesday he was short of copper wire for the coil.
+- Snow on the ground is about 0.65 after light flurries on the 14th.
 - The Strand is showing Fantastic Voyage (from December 12). Change-over day is Friday.
 
 ## Coming up
@@ -18,5 +19,6 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 3 (December 14, 1966): Spain approved Franco's constitution; a Soyuz test rocket exploded on the pad. Rock salt, council quorum calls.
 - Day 2 (December 13, 1966): Pentagon confirmed a U.S. pilot is held in China. First pageant rehearsal.
 - Day 1 (December 12, 1966): first day. Wire services switched to the spelling "Vietnam"; Marge read the story twice.

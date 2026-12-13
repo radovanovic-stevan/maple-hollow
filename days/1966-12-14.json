@@ -1,0 +1,250 @@
+{
+  "day": 3,
+  "date": "1966-12-14",
+  "title": "Rock salt and a quorum",
+  "weather": {
+    "sky": "overcast",
+    "high": 30,
+    "low": 19,
+    "snow": 0.65,
+    "snowfall": [
+      [
+        "06:30",
+        "08:15",
+        0.2
+      ]
+    ],
+    "short": "flurries early, then gray",
+    "note": "A few early flurries added a fresh skim to the lawns, then the sky stayed gray and still. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Spain votes yes on Franco charter",
+    "sub": "Spanish voters approve a new constitution that provides for a monarchy to return someday, with the government reporting about 93 percent in favor."
+  },
+  "history": [
+    {
+      "text": "Spanish voters approved a new constitution proposed by Francisco Franco. It provides for the eventual restoration of the monarchy. The government reported about 89 percent turnout and 93.3 percent voting yes.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "A second unmanned Soviet Soyuz test ended in disaster. The rocket's booster failed to reach full thrust, an escape system fired the capsule away, and the rocket then exploded on the launch pad. One technician was killed.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Verna Felton, a veteran American character actress, died at age 76.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Tuesday the Pentagon confirmed that Capt. Philip E. Smith, an Air Force pilot shot down near Hainan Island in 1965, was a prisoner in China.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "note": "Still number one on the Billboard Hot 100 dated December 10, 1966.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Fantastic Voyage",
+    "note": "Third night at the Strand. It opened in Los Angeles in August.",
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Voyage"
+  },
+  "tv": [
+    {
+      "at": "13:30",
+      "end": "14:00",
+      "net": "CBS",
+      "show": "As the World Turns"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "Batman"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Lost in Space"
+    },
+    {
+      "at": "19:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "The Virginian"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Monroes"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "The Beverly Hillbillies"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "The Man Who Never Was"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "CBS",
+      "show": "Green Acres"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "Bob Hope Presents the Chrysler Theatre"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "Peyton Place"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Gomer Pyle, U.S.M.C."
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "ABC Stage 67"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "The Danny Kaye Show"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "I Spy"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Wednesday schedule.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A gray Wednesday with a few early flurries. Gus Lindqvist set out rock salt by the hardware store door, Ray Whitaker spent the afternoon phoning council members to make sure he had a quorum on Thursday, and Marcus Freeman hunted for copper wire for his crystal radio. The Courier carried the vote in Spain.",
+  "log": [
+    {
+      "at": "06:45",
+      "text": "Flurries drifted over the lawns before the school bus came and thinned out by breakfast."
+    },
+    {
+      "at": "13:00",
+      "text": "Ray Whitaker called around Town Hall to line up a quorum for Thursday's council meeting."
+    },
+    {
+      "at": "13:40",
+      "text": "Gus Lindqvist stacked bags of rock salt by the hardware store door."
+    },
+    {
+      "at": "16:00",
+      "text": "Marcus Freeman worked on his crystal radio at the kitchen table."
+    },
+    {
+      "at": "19:30",
+      "text": "Linda Whitaker put on Batman and the Whitaker house went quiet for half an hour."
+    }
+  ],
+  "talk": {
+    "ray": [
+      "Three members make a quorum. I'll take four.",
+      "Franco won his vote, 93 percent. Funny how that happens."
+    ],
+    "gus": [
+      "Rock salt, fifty pounds a bag. Get it while it's here.",
+      "Spain voted on a king someday. Wouldn't bet on it."
+    ],
+    "marcus": [
+      "I need more copper wire for the coil.",
+      "Did you hear? A Russian rocket blew up on the pad."
+    ],
+    "marge": [
+      "Nothing from Eddie today. Maybe tomorrow."
+    ],
+    "hank": [
+      "Flurries on the route. Nothing worse than wet cards."
+    ],
+    "linda": [
+      "Batman is on at seven-thirty. I'm not telling anyone I watch it."
+    ],
+    "*": [
+      "Council meets tomorrow night.",
+      "Just flurries today, thank goodness.",
+      "{song} again on the radio.",
+      "{movie} is still at the Strand.",
+      "Three more school days."
+    ]
+  },
+  "today": {
+    "gus": [
+      {
+        "at": "13:40",
+        "do": "Setting out rock salt by the door",
+        "steps": [
+          {
+            "go": "hardware:shelf",
+            "stay": 25,
+            "say": "Rock salt by the door, in case anyone slips"
+          },
+          {
+            "go": "hardware:counter",
+            "stay": 120,
+            "chat": true
+          }
+        ]
+      }
+    ],
+    "ray": [
+      {
+        "at": "13:00",
+        "do": "Phoning council members about the quorum",
+        "steps": [
+          {
+            "go": "townhall@mayor:desk",
+            "stay": 90,
+            "say": "I need three of you here Thursday, sharp"
+          },
+          {
+            "go": "hardware:window",
+            "stay": 15,
+            "say": "Gus, you're coming Thursday?"
+          },
+          {
+            "go": "townhall@mayor:desk"
+          }
+        ]
+      }
+    ],
+    "marcus": [
+      {
+        "at": "16:00",
+        "do": "Winding a coil for the crystal radio",
+        "steps": [
+          {
+            "go": "home:table",
+            "stay": 70,
+            "say": "I need more copper wire for the coil"
+          }
+        ]
+      }
+    ]
+  },
+  "visitors": [],
+  "world": {}
+}

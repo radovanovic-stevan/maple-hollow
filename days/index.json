@@ -1,34 +1,48 @@
 {
-  "town": "Maple Hollow",
-  "realStart": "2026-12-12",
-  "start": "1966-12-12",
-  "days": [
-    {
-      "day": 1,
-      "date": "1966-12-12",
-      "title": "A gray Monday, and the town opens its doors",
-      "headline": "Wire services settle on \"Vietnam\"",
-      "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
-      "log": [
-        "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold.",
-        "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there.",
-        "Flurries started a little before dusk.",
-        "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees."
-      ]
-    },
-    {
-      "day": 2,
-      "date": "1966-12-13",
-      "title": "Rehearsal night at First Methodist",
-      "headline": "Pentagon says flier is held by Red China",
-      "summary": "A colder Tuesday. Grace Pike held the first rehearsal for Sunday's Christmas pageant, and Susie Kowalski made her case to be an angel. Irene skipped coffee at the Whitakers' to bake for the Brownie sale, and the morning Courier had the news about the pilot held in China.",
-      "log": [
-        "Marge Lindqvist read about the pilot held in China and said a prayer for his mother.",
-        "Irene Kowalski skipped her coffee at the Whitakers' to bake for the Brownie bake sale.",
-        "Grace Pike held the first pageant rehearsal at First Methodist.",
-        "Susie Kowalski went to the rehearsal and asked, more than once, to be an angel.",
-        "Loretta Freeman sewed shepherd costumes at the kitchen table instead of watching television."
-      ]
-    }
-  ]
+ "town": "Maple Hollow",
+ "realStart": "2026-12-12",
+ "start": "1966-12-12",
+ "days": [
+  {
+   "day": 1,
+   "date": "1966-12-12",
+   "title": "A gray Monday, and the town opens its doors",
+   "headline": "Wire services settle on \"Vietnam\"",
+   "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
+   "log": [
+    "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold.",
+    "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there.",
+    "Flurries started a little before dusk.",
+    "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees."
+   ]
+  },
+  {
+   "day": 2,
+   "date": "1966-12-13",
+   "title": "Rehearsal night at First Methodist",
+   "headline": "Pentagon says flier is held by Red China",
+   "summary": "A colder Tuesday. Grace Pike held the first rehearsal for Sunday's Christmas pageant, and Susie Kowalski made her case to be an angel. Irene skipped coffee at the Whitakers' to bake for the Brownie sale, and the morning Courier had the news about the pilot held in China.",
+   "log": [
+    "Marge Lindqvist read about the pilot held in China and said a prayer for his mother.",
+    "Irene Kowalski skipped her coffee at the Whitakers' to bake for the Brownie bake sale.",
+    "Grace Pike held the first pageant rehearsal at First Methodist.",
+    "Susie Kowalski went to the rehearsal and asked, more than once, to be an angel.",
+    "Loretta Freeman sewed shepherd costumes at the kitchen table instead of watching television."
+   ]
+  },
+  {
+   "day": 3,
+   "date": "1966-12-14",
+   "title": "Rock salt and a quorum",
+   "headline": "Spain votes yes on Franco charter",
+   "summary": "A gray Wednesday with a few early flurries. Gus Lindqvist set out rock salt by the hardware store door, Ray Whitaker spent the afternoon phoning council members to make sure he had a quorum on Thursday, and Marcus Freeman hunted for copper wire for his crystal radio. The Courier carried the vote in Spain.",
+   "log": [
+    "Flurries drifted over the lawns before the school bus came and thinned out by breakfast.",
+    "Ray Whitaker called around Town Hall to line up a quorum for Thursday's council meeting.",
+    "Gus Lindqvist stacked bags of rock salt by the hardware store door.",
+    "Marcus Freeman worked on his crystal radio at the kitchen table.",
+    "Linda Whitaker put on Batman and the Whitaker house went quiet for half an hour."
+   ]
+  }
+ ]
 }
