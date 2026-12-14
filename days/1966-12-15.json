@@ -1,0 +1,247 @@
+{
+  "day": 4,
+  "date": "1966-12-15",
+  "title": "Council night, and a sad evening for the Disney fans",
+  "weather": {
+    "sky": "overcast",
+    "high": 31,
+    "low": 18,
+    "snow": 0.65,
+    "snowfall": [],
+    "short": "gray and cold",
+    "note": "A cold, still, gray day with no new snow, so the lawns kept yesterday's cover. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Walt Disney dies at 65",
+    "sub": "The film producer and creator of Mickey Mouse and Disneyland died in a Burbank hospital of complications from lung cancer."
+  },
+  "history": [
+    {
+      "text": "Walt Disney, creator of Mickey Mouse and founder of the Disney studio and Disneyland, died in Burbank, California, at age 65. The cause was circulatory collapse brought on by lung cancer.",
+      "source": "https://en.wikipedia.org/wiki/Walt_Disney"
+    },
+    {
+      "text": "Jacqueline Kennedy announced she would seek to block publication of William Manchester's book about the assassination of President Kennedy, saying it broke her agreement with the author.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Astronomer Audouin Dollfus of France spotted a new moon of Saturn, later named Janus.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Wednesday, Spanish voters approved a new constitution proposed by Francisco Franco, with the government reporting about 93 percent in favor.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "note": "Number one on the Billboard Hot 100 dated December 10, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Fantastic Voyage",
+    "note": "Fourth night at the Strand. It opened in Los Angeles in August.",
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Voyage"
+  },
+  "tv": [
+    {
+      "at": "13:30",
+      "end": "14:00",
+      "net": "CBS",
+      "show": "As the World Turns"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "Batman"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "F Troop"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Dating Game"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "Bewitched"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "That Girl"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "Hawk"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Jericho"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "My Three Sons"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "CBS Thursday Night Movie"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Daniel Boone"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "NBC",
+      "show": "Star Trek"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "The Hero"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "The Dean Martin Show"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Thursday schedule.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A cold gray Thursday with no new snow. Town council met at Town Hall in the evening with Ray Whitaker presiding and Gus Lindqvist in his good coat. Susie Kowalski went back to pageant rehearsal with hopes of a halo, and Marcus Freeman finally got a spool of copper wire. The Courier carried the death of Walt Disney.",
+  "log": [
+    {
+      "at": "07:30",
+      "text": "Gus Lindqvist opened the hardware store and found a sack of rock salt left by the door."
+    },
+    {
+      "at": "15:45",
+      "text": "Susie Kowalski went to a second pageant rehearsal at First Methodist, still hoping to be an angel."
+    },
+    {
+      "at": "16:30",
+      "text": "Marcus Freeman wound a spool of copper wire onto his crystal radio coil."
+    },
+    {
+      "at": "19:00",
+      "text": "Ray Whitaker called the town council to order at Town Hall."
+    },
+    {
+      "at": "19:30",
+      "text": "Linda Whitaker watched Batman while her father was at the council meeting."
+    }
+  ],
+  "talk": {
+    "ray": [
+      "Council will come to order. Quorum's here, thank heaven.",
+      "Walt Disney gone at sixty-five. Mickey Mouse will outlive us all."
+    ],
+    "gus": [
+      "Meeting tonight. Where did I put my good coat?",
+      "Disney made good pictures for children. A shame."
+    ],
+    "marcus": [
+      "I finally got the copper wire. Now to see if I can hear anything."
+    ],
+    "susie": [
+      "Walt Disney died. Do angels get to meet him?"
+    ],
+    "marge": [
+      "Still nothing from Eddie. Maybe tomorrow."
+    ],
+    "hank": [
+      "Cold on the route. Sorry, no letters for Marge today."
+    ],
+    "*": [
+      "Did you read about Walt Disney? Sixty-five.",
+      "Council meets tonight.",
+      "{song} on the radio again.",
+      "{movie} is still at the Strand.",
+      "Two more school days."
+    ]
+  },
+  "today": {
+    "ray": [
+      {
+        "at": "19:00",
+        "do": "Presiding at the town council meeting",
+        "steps": [
+          {
+            "go": "townhall@mayor:desk",
+            "stay": 90,
+            "say": "The council will come to order"
+          }
+        ]
+      }
+    ],
+    "gus": [
+      {
+        "at": "19:00",
+        "do": "Attending the council meeting",
+        "steps": [
+          {
+            "go": "townhall",
+            "stay": 90,
+            "say": "I move we get Oak Street plowed"
+          }
+        ]
+      }
+    ],
+    "marcus": [
+      {
+        "at": "16:30",
+        "do": "Winding the coil with the new copper wire",
+        "steps": [
+          {
+            "go": "home:table",
+            "stay": 70,
+            "say": "Now it's the right gauge"
+          }
+        ]
+      }
+    ],
+    "susie": [
+      {
+        "at": "15:45",
+        "do": "Pageant rehearsal, hoping to be an angel",
+        "steps": [
+          {
+            "go": "church:pew",
+            "stay": 65,
+            "say": "Can I be an angel yet?"
+          },
+          {
+            "go": "home@kids",
+            "stay": 10
+          }
+        ]
+      }
+    ]
+  },
+  "visitors": [],
+  "world": {}
+}
