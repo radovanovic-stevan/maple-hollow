@@ -1,0 +1,234 @@
+{
+  "day": 5,
+  "date": "1966-12-16",
+  "title": "A letter from Eddie, and the last bell before Christmas",
+  "weather": {
+    "sky": "overcast",
+    "high": 32,
+    "low": 21,
+    "snow": 0.7,
+    "snowfall": [
+      [
+        "17:00",
+        "19:30",
+        0.3
+      ]
+    ],
+    "short": "gray, light snow by suppertime",
+    "note": "A cold gray day, with light snow starting late in the afternoon and freshening the lawns. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "U.N. votes oil embargo on Rhodesia",
+    "sub": "The Security Council voted 11 to 0 for economic sanctions against the white-minority government of Ian Smith."
+  },
+  "history": [
+    {
+      "text": "The U.N. Security Council voted 11 to 0 to impose an oil embargo and other economic sanctions on Rhodesia, whose white-minority government had declared independence from Britain.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The U.N. General Assembly unanimously adopted two human rights covenants, one on civil and political rights and one on economic, social and cultural rights.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Thursday, Walt Disney died at 65 in Burbank. Flags in Los Angeles County were lowered to half-staff.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "note": "Number one on the Billboard Hot 100 dated December 10, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "New at the Strand tonight, replacing Fantastic Voyage. It was released in the U.S. in May.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "13:30",
+      "end": "14:00",
+      "net": "CBS",
+      "show": "As the World Turns"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "The Green Hornet"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Time Tunnel"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "The Milton Berle Show"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "12 O'Clock High"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "The Wild Wild West"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "Hogan's Heroes"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "The CBS Friday Night Movie"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Tarzan"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "NBC",
+      "show": "The Man from U.N.C.L.E."
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "T.H.E. Cat"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "Laredo"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Friday schedule (fall lineup).",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A cold gray Friday, the last day of school before Christmas break. A letter from Eddie finally reached Marge Lindqvist, and Irene Kowalski spent the afternoon baking for Saturday's Brownie sale. Marcus Freeman kept at his crystal radio, and light snow began at suppertime. The Strand put up a new picture on the marquee.",
+  "log": [
+    {
+      "at": "10:45",
+      "text": "Marge Lindqvist read a letter from Eddie at the kitchen table and read it twice."
+    },
+    {
+      "at": "14:30",
+      "text": "Irene Kowalski baked trays of cookies at home for Saturday's Brownie bake sale."
+    },
+    {
+      "at": "16:30",
+      "text": "Marcus Freeman tested his crystal radio and heard a faint, crackling voice."
+    },
+    {
+      "at": "17:00",
+      "text": "Light snow began over Maple Hollow."
+    },
+    {
+      "at": "18:00",
+      "text": "The Strand changed its marquee to The Russians Are Coming, the Russians Are Coming."
+    }
+  ],
+  "talk": {
+    "marge": [
+      "Eddie wrote. He says it's hot and he misses snow.",
+      "I'll read it to Gus again tonight."
+    ],
+    "gus": [
+      "Marge got a letter from Eddie. I haven't stopped smiling.",
+      "The U.N. is taking on Rhodesia. Far away, but it matters."
+    ],
+    "irene": [
+      "Three dozen cookies for the Brownies and the oven still going."
+    ],
+    "marcus": [
+      "I heard a voice. Faint, but a real voice."
+    ],
+    "susie": [
+      "Last day of school! Christmas is nine days off."
+    ],
+    "hank": [
+      "Had a letter for Marge today. Best part of my route."
+    ],
+    "stan": [
+      "New picture tonight: {movie}."
+    ],
+    "*": [
+      "{song} again on the radio.",
+      "Last day of school before Christmas.",
+      "Oil embargo on Rhodesia, says the paper.",
+      "{headline}, that's the Courier today.",
+      "Looks like snow by suppertime."
+    ]
+  },
+  "today": {
+    "marge": [
+      {
+        "at": "10:30",
+        "do": "Reading a letter from Eddie",
+        "steps": [
+          {
+            "go": "home@living",
+            "stay": 15
+          },
+          {
+            "go": "maplewalk",
+            "stay": 5,
+            "say": "Anything from Eddie, Hank?"
+          },
+          {
+            "go": "home:table",
+            "stay": 25,
+            "carry": "letter",
+            "say": "Oh, he's all right. He's all right."
+          }
+        ]
+      }
+    ],
+    "irene": [
+      {
+        "at": "14:30",
+        "do": "Baking cookies for the Brownie sale",
+        "steps": [
+          {
+            "go": "home:stove",
+            "stay": 120,
+            "carry": "tray",
+            "say": "Another dozen, then the frosting"
+          }
+        ]
+      }
+    ],
+    "marcus": [
+      {
+        "at": "16:30",
+        "do": "Testing the crystal radio",
+        "steps": [
+          {
+            "go": "home:table",
+            "stay": 70,
+            "say": "I heard a voice. I think it was a voice."
+          }
+        ]
+      }
+    ]
+  },
+  "visitors": [],
+  "world": {}
+}
