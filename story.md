@@ -6,19 +6,20 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Eddie Lindqvist (Gus and Marge's son) is serving in Vietnam. A letter reached Marge on Friday the 16th (hot, he misses snow); the next one is a week or two off.
 - The town council met Thursday, December 15, at Town Hall with a quorum. Gus moved to get Oak Street plowed; outcome not yet decided (follow up). Rock salt is by the hardware store door.
 - Christmas: most houses have lights up. The Freemans and the Brennans put theirs up on December 11. The Garners, the Pruitts and Hank Dobbs have none yet.
-- The Christmas pageant at First Methodist is Sunday evening, December 18. First rehearsal was Tuesday the 13th. Loretta Freeman is sewing the costumes (shepherds in bathrobes). Susie Kowalski keeps asking to be an angel; Grace hasn't decided. Next rehearsal could be Thursday after school.
-- Irene Kowalski is baking cookies for the Brownie troop bake sale (she skipped coffee at the Whitakers' on Tuesday to bake). The sale could be Saturday the 17th.
+- The Christmas pageant at First Methodist is Sunday evening, December 18. Last rehearsal was Saturday the 17th; Susie tried on a halo. First rehearsal was Tuesday the 13th. Loretta Freeman is sewing the costumes (shepherds in bathrobes). Susie Kowalski keeps asking to be an angel; Grace hasn't decided. Next rehearsal could be Thursday after school.
+- The Brownie bake sale ran Saturday the 17th outside Garner's Market (Irene and Susie, a nickel a cookie). Done.
 - Marcus Freeman's crystal radio picked up a faint voice on the 16th.
-- Snow on the ground is about 0.7 after light snow on the evening of the 16th.
+- Snow on the ground is about 0.7, a clear cold day on the 17th (high 29). Oak Street is still not plowed.
 - Walt Disney died on the 15th; the town talked about it, Susie asked about angels.
-- The Strand is showing The Russians Are Coming, the Russians Are Coming (from December 16). Next change-over Friday the 23rd.
+- The Strand is showing The Russians Are Coming, the Russians Are Coming (from December 16). Next change-over Friday the 23rd. Principal Gaines checked the school on the 17th; the building is closed for break.
 
 ## Coming up
-- Saturday, December 17: Christmas break starts.
+- Sunday, December 18: church at 11, pageant in the evening.
 - Saturday, December 24: Christmas Eve service at 11 p.m.
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 6 (December 17, 1966): first pancreas transplant succeeded in Minnesota; Biosatellite I lost; Winchester Cathedral back at number one. Bake sale, last pageant rehearsal, first day of break.
 - Day 5 (December 16, 1966): U.N. oil embargo on Rhodesia. Eddie's letter arrived; Irene baked for the Saturday sale; last school day.
 - Day 4 (December 15, 1966): Walt Disney died; Jacqueline Kennedy moved against Manchester's book. Council met; second rehearsal.
 - Day 3 (December 14, 1966): Spain approved Franco's constitution; a Soyuz test rocket exploded on the pad. Rock salt, council quorum calls.

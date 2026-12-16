@@ -1,0 +1,292 @@
+{
+  "day": 6,
+  "date": "1966-12-17",
+  "title": "The Brownie bake sale, and the first Saturday of Christmas break",
+  "weather": {
+    "sky": "clear",
+    "high": 29,
+    "low": 14,
+    "snow": 0.7,
+    "snowfall": [],
+    "short": "clear, bright and cold",
+    "note": "The snow stopped overnight and the sky cleared, so the lawns stayed white and the cold sharpened. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Surgeons transplant a pancreas in Minnesota",
+    "sub": "Doctors at the University of Minnesota gave a 28-year-old diabetic woman a new pancreas, the first such operation to succeed."
+  },
+  "history": [
+    {
+      "text": "Surgeons at the University of Minnesota, led by William Kelly and Richard Lillehei, performed the first successful human pancreas transplant, on a 28-year-old woman with diabetes.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The Biosatellite I spacecraft, carrying about 10 million biological specimens, was lost in orbit three days after launch when its retrorocket failed to fire.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Walt Disney was cremated in Glendale, California, two days after his death.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Friday, the U.N. Security Council voted 11 to 0 for an oil embargo and other sanctions against Rhodesia.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, back on top after one week of Good Vibrations.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Second night at the Strand. It was released in the U.S. in May.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "Shane"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "The Lawrence Welk Show"
+    },
+    {
+      "at": "21:30",
+      "end": "22:30",
+      "net": "ABC",
+      "show": "The Hollywood Palace"
+    },
+    {
+      "at": "22:30",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "ABC Scope"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "The Jackie Gleason Show"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "Pistols 'n' Petticoats"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Mission: Impossible"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "Gunsmoke"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "NBC",
+      "show": "Flipper"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Please Don't Eat the Daisies"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "Get Smart"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "NBC Saturday Night at the Movies"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Saturday schedule (fall lineup).",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A bright, cold Saturday and the first day of Christmas break. Irene Kowalski and Susie sold cookies for the Brownie troop outside Garner's Market, and Grace Pike ran a last rehearsal for Sunday's pageant with Susie in a borrowed halo. The Courier carried the pancreas transplant in Minnesota, and the Strand kept its picture for a second night.",
+  "log": [
+    {
+      "at": "09:00",
+      "text": "Irene Kowalski set up the Brownie bake sale table at Garner's Market."
+    },
+    {
+      "at": "10:30",
+      "text": "Susie Kowalski stood at the bake sale table and called out the price of a cookie."
+    },
+    {
+      "at": "13:15",
+      "text": "Kids lined up at the Strand for the Saturday matinee of The Russians Are Coming, the Russians Are Coming."
+    },
+    {
+      "at": "15:15",
+      "text": "Grace Pike led a last pageant rehearsal at First Methodist, with Susie trying on a halo."
+    },
+    {
+      "at": "18:45",
+      "text": "Dorothy and Ray Whitaker's house went quiet while Linda watched Saturday night television."
+    }
+  ],
+  "talk": {
+    "irene": [
+      "Brownie cookies, a nickel apiece. Every last one is homemade.",
+      "Frank has eaten three already. He says it was quality control."
+    ],
+    "susie": [
+      "Cookies! Get your cookies!",
+      "Mrs. Pike says angels have to stand very still.",
+      "I'm going to be a shepherd if I can't be an angel, but I'm going to be an angel."
+    ],
+    "grace": [
+      "Tomorrow night, everyone. Speak up, and stand where I put you."
+    ],
+    "gus": [
+      "Salt is working on the walk. Oak Street still isn't plowed, though."
+    ],
+    "marge": [
+      "Eddie's letter is going in the Christmas box on the mantel."
+    ],
+    "marcus": [
+      "I'm still trying for that voice. Wire's the problem."
+    ],
+    "stan": [
+      "Second night of {movie}. Good crowd for the matinee."
+    ],
+    "hank": [
+      "Cold and clear. A good day to walk the route."
+    ],
+    "*": [
+      "{song} again, and I don't mind it.",
+      "No school until January. Imagine that.",
+      "A new pancreas, says the paper. Doctors can do anything now.",
+      "{headline}. Read it in the Courier.",
+      "Cold and clear today. Perfect for the bake sale.",
+      "Pageant tomorrow night."
+    ],
+    "gaines": [
+      "Forty minutes to lock up and wish the building a merry Christmas."
+    ]
+  },
+  "today": {
+    "irene": [
+      {
+        "at": "09:00",
+        "do": "Running the Brownie bake sale",
+        "steps": [
+          {
+            "go": "market:window",
+            "stay": 150,
+            "carry": "tray",
+            "chat": true,
+            "say": "Brownie cookies, a nickel apiece"
+          },
+          {
+            "go": "home",
+            "carry": null
+          }
+        ]
+      }
+    ],
+    "susie": [
+      {
+        "at": "10:30",
+        "do": "Helping at the bake sale",
+        "steps": [
+          {
+            "go": "market:window",
+            "stay": 60,
+            "say": "Cookies! Get your cookies!"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      },
+      {
+        "at": "15:15",
+        "do": "Pageant rehearsal at the church",
+        "steps": [
+          {
+            "go": "church:pew",
+            "stay": 50,
+            "say": "Do angels have to be quiet?"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "grace": [
+      {
+        "at": "15:15",
+        "do": "A last pageant rehearsal",
+        "steps": [
+          {
+            "go": "church:organ",
+            "stay": 50,
+            "say": "Once more from the shepherds, please"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "gaines": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home in Mansfield",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "10:00",
+          "do": "Checking the school before break",
+          "steps": [
+            {
+              "drive": "lot:main",
+              "near": "school"
+            },
+            {
+              "go": "school@hall:bench",
+              "stay": 30,
+              "say": "Furnace is set low for the break"
+            },
+            {
+              "go": "school@classB:tdesk",
+              "stay": 30,
+              "carry": "books"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "visitors": [],
+  "world": {}
+}
