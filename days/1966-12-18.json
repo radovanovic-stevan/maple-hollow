@@ -1,0 +1,364 @@
+{
+  "day": 7,
+  "date": "1966-12-18",
+  "title": "The Christmas pageant at First Methodist",
+  "weather": {
+    "sky": "overcast",
+    "high": 31,
+    "low": 17,
+    "snow": 0.75,
+    "snowfall": [
+      [
+        "15:00",
+        "17:00",
+        0.2
+      ]
+    ],
+    "short": "gray, flurries in the afternoon",
+    "note": "A gray, cold Sunday with a few flurries in the afternoon, just enough to freshen the lawns before the pageant. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Colombian airliner crashes short of Bogota runway",
+    "sub": "A flight from Miami went down just before the airport, and 17 of the 59 people aboard were killed."
+  },
+  "history": [
+    {
+      "text": "A passenger plane flying from Miami to Bogota crashed short of the runway at El Dorado airport. Thirteen passengers and four crew members died, out of 59 aboard.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "CBS showed the cartoon special How the Grinch Stole Christmas for the first time. Boris Karloff narrated it.",
+      "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas!_(TV_special)"
+    },
+    {
+      "text": "In the NFL game at Dallas, Pete Gogolak's field goal was blocked, and he kicked the loose ball again with his other foot. The officials ruled the second kick did not count.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Leonid Brezhnev received the Hero of the Soviet Union medal, the day before his 60th birthday.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Still at the Strand on Sunday. It was released in the U.S. on May 25, 1966.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "Voyage to the Bottom of the Sea"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The F.B.I."
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "The ABC Sunday Night Movie"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "CBS",
+      "show": "It's About Time"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "The Ed Sullivan Show"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "The Garry Moore Show"
+    },
+    {
+      "at": "22:00",
+      "end": "22:30",
+      "net": "CBS",
+      "show": "Candid Camera"
+    },
+    {
+      "at": "22:30",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "What's My Line?"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Walt Disney's Wonderful World of Color"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "Hey, Landlord"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "Bonanza"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "The Andy Williams Show"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Sunday schedule (fall lineup). Earlier that evening CBS aired the new cartoon special How the Grinch Stole Christmas, which the Paley Center lists at 7:00 p.m.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A gray, cold Sunday with a few flurries in the afternoon. The Kowalski boy delivered the heavy Sunday paper, the town went to church at eleven, and in the evening First Methodist held its Christmas pageant, with Grace Pike at the organ and Susie Kowalski in her halo at last. The Courier carried a plane crash in Colombia, and families came home to watch television.",
+  "log": [
+    {
+      "at": "06:20",
+      "text": "Danny Kowalski delivered the heavy Sunday paper along Oak Street."
+    },
+    {
+      "at": "10:30",
+      "text": "Rev. Arthur Pike preached from the pulpit at First Methodist."
+    },
+    {
+      "at": "15:00",
+      "text": "Light flurries drifted over Maple Hollow."
+    },
+    {
+      "at": "18:15",
+      "text": "Susie Kowalski and Loretta Freeman took their places at First Methodist for the Christmas pageant."
+    },
+    {
+      "at": "18:30",
+      "text": "Grace Pike played the organ as the Christmas pageant began."
+    }
+  ],
+  "talk": {
+    "susie": [
+      "I'm wearing the halo. I'm an angel. Mrs. Pike said so.",
+      "Angels stand very still. I can do that."
+    ],
+    "grace": [
+      "Places, everyone. Shepherds on the left, please."
+    ],
+    "arthur": [
+      "Thank you all for coming out in the cold."
+    ],
+    "loretta": [
+      "The bathrobes held. I was worried about the bathrobes."
+    ],
+    "irene": [
+      "Susie hasn't stopped smiling since noon."
+    ],
+    "marge": [
+      "I'll sing tonight and think of Eddie. He's in my heart, wherever he is."
+    ],
+    "gus": [
+      "Oak Street still hasn't been plowed. We'll see what the council says."
+    ],
+    "stan": [
+      "Sunday at the Strand, and {movie} is still drawing a crowd."
+    ],
+    "marcus": [
+      "I heard a voice again on the radio. It was a man reading numbers."
+    ],
+    "linda": [
+      "Did you see the Grinch special? My brother wants to watch it again."
+    ],
+    "*": [
+      "A plane went down near Bogota. Seventeen people, says the paper.",
+      "Cold and gray, but the pageant will warm the church.",
+      "{song} is still on the radio. I'm not sick of it yet.",
+      "Pete Gogolak kicked it twice, and the second one didn't count. Imagine that.",
+      "The Grinch was on CBS tonight, and he was a funny green fellow."
+    ],
+    "gaines": [
+      "Our school children, one and all. Well done, Mrs. Pike."
+    ]
+  },
+  "today": {
+    "susie": [
+      {
+        "at": "18:15",
+        "do": "In the Christmas pageant",
+        "steps": [
+          {
+            "go": "church:pew",
+            "stay": 75,
+            "say": "I'm an angel!"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "loretta": [
+      {
+        "at": "18:15",
+        "do": "Watching the pageant she sewed for",
+        "steps": [
+          {
+            "go": "church:pew",
+            "stay": 80,
+            "say": "Not a single bathrobe came untied"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "grace": [
+      {
+        "at": "18:30",
+        "do": "Playing the organ for the pageant",
+        "steps": [
+          {
+            "go": "church:organ",
+            "stay": 80,
+            "say": "Silent night, holy night"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "arthur": [
+      {
+        "at": "18:30",
+        "do": "Leading the Christmas pageant",
+        "steps": [
+          {
+            "go": "church:pulpit",
+            "stay": 75,
+            "say": "And she brought forth her firstborn son"
+          },
+          {
+            "go": "churchsteps",
+            "stay": 15,
+            "say": "Thank you all for coming"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      },
+      {
+        "at": "19:00",
+        "skip": true
+      }
+    ],
+    "stan": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "13:30",
+          "do": "Opening the Strand for the Sunday matinee",
+          "steps": [
+            {
+              "drive": "curb:strand"
+            },
+            {
+              "go": "strand:window",
+              "stay": 120,
+              "say": "Still the Russians, folks. Sunday matinee"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    },
+    "gaines": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home in Mansfield",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "18:10",
+          "do": "Attending the pageant",
+          "steps": [
+            {
+              "drive": "lot:church"
+            },
+            {
+              "go": "church:pew",
+              "stay": 80,
+              "say": "A fine turnout"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    },
+    "gil": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "His day off",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "18:10",
+          "do": "Coming to the pageant",
+          "steps": [
+            {
+              "drive": "lot:church"
+            },
+            {
+              "go": "church:pew",
+              "stay": 80
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "visitors": [],
+  "world": {}
+}
