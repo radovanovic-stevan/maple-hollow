@@ -1,104 +1,117 @@
 {
- "town": "Maple Hollow",
- "realStart": "2026-12-12",
- "start": "1966-12-12",
- "days": [
-  {
-   "day": 1,
-   "date": "1966-12-12",
-   "title": "A gray Monday, and the town opens its doors",
-   "headline": "Wire services settle on \"Vietnam\"",
-   "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
-   "log": [
-    "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold.",
-    "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there.",
-    "Flurries started a little before dusk.",
-    "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees."
-   ]
-  },
-  {
-   "day": 2,
-   "date": "1966-12-13",
-   "title": "Rehearsal night at First Methodist",
-   "headline": "Pentagon says flier is held by Red China",
-   "summary": "A colder Tuesday. Grace Pike held the first rehearsal for Sunday's Christmas pageant, and Susie Kowalski made her case to be an angel. Irene skipped coffee at the Whitakers' to bake for the Brownie sale, and the morning Courier had the news about the pilot held in China.",
-   "log": [
-    "Marge Lindqvist read about the pilot held in China and said a prayer for his mother.",
-    "Irene Kowalski skipped her coffee at the Whitakers' to bake for the Brownie bake sale.",
-    "Grace Pike held the first pageant rehearsal at First Methodist.",
-    "Susie Kowalski went to the rehearsal and asked, more than once, to be an angel.",
-    "Loretta Freeman sewed shepherd costumes at the kitchen table instead of watching television."
-   ]
-  },
-  {
-   "day": 3,
-   "date": "1966-12-14",
-   "title": "Rock salt and a quorum",
-   "headline": "Spain votes yes on Franco charter",
-   "summary": "A gray Wednesday with a few early flurries. Gus Lindqvist set out rock salt by the hardware store door, Ray Whitaker spent the afternoon phoning council members to make sure he had a quorum on Thursday, and Marcus Freeman hunted for copper wire for his crystal radio. The Courier carried the vote in Spain.",
-   "log": [
-    "Flurries drifted over the lawns before the school bus came and thinned out by breakfast.",
-    "Ray Whitaker called around Town Hall to line up a quorum for Thursday's council meeting.",
-    "Gus Lindqvist stacked bags of rock salt by the hardware store door.",
-    "Marcus Freeman worked on his crystal radio at the kitchen table.",
-    "Linda Whitaker put on Batman and the Whitaker house went quiet for half an hour."
-   ]
-  },
-  {
-   "day": 4,
-   "date": "1966-12-15",
-   "title": "Council night, and a sad evening for the Disney fans",
-   "headline": "Walt Disney dies at 65",
-   "summary": "A cold gray Thursday with no new snow. Town council met at Town Hall in the evening with Ray Whitaker presiding and Gus Lindqvist in his good coat. Susie Kowalski went back to pageant rehearsal with hopes of a halo, and Marcus Freeman finally got a spool of copper wire. The Courier carried the death of Walt Disney.",
-   "log": [
-    "Gus Lindqvist opened the hardware store and found a sack of rock salt left by the door.",
-    "Susie Kowalski went to a second pageant rehearsal at First Methodist, still hoping to be an angel.",
-    "Marcus Freeman wound a spool of copper wire onto his crystal radio coil.",
-    "Ray Whitaker called the town council to order at Town Hall.",
-    "Linda Whitaker watched Batman while her father was at the council meeting."
-   ]
-  },
-  {
-   "day": 5,
-   "date": "1966-12-16",
-   "title": "A letter from Eddie, and the last bell before Christmas",
-   "headline": "U.N. votes oil embargo on Rhodesia",
-   "summary": "A cold gray Friday, the last day of school before Christmas break. A letter from Eddie finally reached Marge Lindqvist, and Irene Kowalski spent the afternoon baking for Saturday's Brownie sale. Marcus Freeman kept at his crystal radio, and light snow began at suppertime. The Strand put up a new picture on the marquee.",
-   "log": [
-    "Marge Lindqvist read a letter from Eddie at the kitchen table and read it twice.",
-    "Irene Kowalski baked trays of cookies at home for Saturday's Brownie bake sale.",
-    "Marcus Freeman tested his crystal radio and heard a faint, crackling voice.",
-    "Light snow began over Maple Hollow.",
-    "The Strand changed its marquee to The Russians Are Coming, the Russians Are Coming."
-   ]
-  },
-  {
-   "day": 6,
-   "date": "1966-12-17",
-   "title": "The Brownie bake sale, and the first Saturday of Christmas break",
-   "headline": "Surgeons transplant a pancreas in Minnesota",
-   "summary": "A bright, cold Saturday and the first day of Christmas break. Irene Kowalski and Susie sold cookies for the Brownie troop outside Garner's Market, and Grace Pike ran a last rehearsal for Sunday's pageant with Susie in a borrowed halo. The Courier carried the pancreas transplant in Minnesota, and the Strand kept its picture for a second night.",
-   "log": [
-    "Irene Kowalski set up the Brownie bake sale table at Garner's Market.",
-    "Susie Kowalski stood at the bake sale table and called out the price of a cookie.",
-    "Kids lined up at the Strand for the Saturday matinee of The Russians Are Coming, the Russians Are Coming.",
-    "Grace Pike led a last pageant rehearsal at First Methodist, with Susie trying on a halo.",
-    "Dorothy and Ray Whitaker's house went quiet while Linda watched Saturday night television."
-   ]
-  },
-  {
-   "day": 7,
-   "date": "1966-12-18",
-   "title": "The Christmas pageant at First Methodist",
-   "headline": "Colombian airliner crashes short of Bogota runway",
-   "summary": "A gray, cold Sunday with a few flurries in the afternoon. The Kowalski boy delivered the heavy Sunday paper, the town went to church at eleven, and in the evening First Methodist held its Christmas pageant, with Grace Pike at the organ and Susie Kowalski in her halo at last. The Courier carried a plane crash in Colombia, and families came home to watch television.",
-   "log": [
-    "Danny Kowalski delivered the heavy Sunday paper along Oak Street.",
-    "Rev. Arthur Pike preached from the pulpit at First Methodist.",
-    "Light flurries drifted over Maple Hollow.",
-    "Susie Kowalski and Loretta Freeman took their places at First Methodist for the Christmas pageant.",
-    "Grace Pike played the organ as the Christmas pageant began."
-   ]
-  }
- ]
+  "town": "Maple Hollow",
+  "realStart": "2026-12-12",
+  "start": "1966-12-12",
+  "days": [
+    {
+      "day": 1,
+      "date": "1966-12-12",
+      "title": "A gray Monday, and the town opens its doors",
+      "headline": "Wire services settle on \"Vietnam\"",
+      "summary": "The first day we look in on Maple Hollow. School is in for one more week before Christmas break, Frank is on the day shift at the mill, and the Strand finally has Fantastic Voyage. Marge Lindqvist read the Vietnam story in the Courier twice.",
+      "log": [
+        "Danny Kowalski folded the morning Courier at the paper box and rode his route in the cold.",
+        "Marge Lindqvist read the Vietnam story in the paper twice. Her son Eddie is over there.",
+        "Flurries started a little before dusk.",
+        "Most of Oak Street had the television on. The Kowalski kids won the argument and got The Monkees."
+      ]
+    },
+    {
+      "day": 2,
+      "date": "1966-12-13",
+      "title": "Rehearsal night at First Methodist",
+      "headline": "Pentagon says flier is held by Red China",
+      "summary": "A colder Tuesday. Grace Pike held the first rehearsal for Sunday's Christmas pageant, and Susie Kowalski made her case to be an angel. Irene skipped coffee at the Whitakers' to bake for the Brownie sale, and the morning Courier had the news about the pilot held in China.",
+      "log": [
+        "Marge Lindqvist read about the pilot held in China and said a prayer for his mother.",
+        "Irene Kowalski skipped her coffee at the Whitakers' to bake for the Brownie bake sale.",
+        "Grace Pike held the first pageant rehearsal at First Methodist.",
+        "Susie Kowalski went to the rehearsal and asked, more than once, to be an angel.",
+        "Loretta Freeman sewed shepherd costumes at the kitchen table instead of watching television."
+      ]
+    },
+    {
+      "day": 3,
+      "date": "1966-12-14",
+      "title": "Rock salt and a quorum",
+      "headline": "Spain votes yes on Franco charter",
+      "summary": "A gray Wednesday with a few early flurries. Gus Lindqvist set out rock salt by the hardware store door, Ray Whitaker spent the afternoon phoning council members to make sure he had a quorum on Thursday, and Marcus Freeman hunted for copper wire for his crystal radio. The Courier carried the vote in Spain.",
+      "log": [
+        "Flurries drifted over the lawns before the school bus came and thinned out by breakfast.",
+        "Ray Whitaker called around Town Hall to line up a quorum for Thursday's council meeting.",
+        "Gus Lindqvist stacked bags of rock salt by the hardware store door.",
+        "Marcus Freeman worked on his crystal radio at the kitchen table.",
+        "Linda Whitaker put on Batman and the Whitaker house went quiet for half an hour."
+      ]
+    },
+    {
+      "day": 4,
+      "date": "1966-12-15",
+      "title": "Council night, and a sad evening for the Disney fans",
+      "headline": "Walt Disney dies at 65",
+      "summary": "A cold gray Thursday with no new snow. Town council met at Town Hall in the evening with Ray Whitaker presiding and Gus Lindqvist in his good coat. Susie Kowalski went back to pageant rehearsal with hopes of a halo, and Marcus Freeman finally got a spool of copper wire. The Courier carried the death of Walt Disney.",
+      "log": [
+        "Gus Lindqvist opened the hardware store and found a sack of rock salt left by the door.",
+        "Susie Kowalski went to a second pageant rehearsal at First Methodist, still hoping to be an angel.",
+        "Marcus Freeman wound a spool of copper wire onto his crystal radio coil.",
+        "Ray Whitaker called the town council to order at Town Hall.",
+        "Linda Whitaker watched Batman while her father was at the council meeting."
+      ]
+    },
+    {
+      "day": 5,
+      "date": "1966-12-16",
+      "title": "A letter from Eddie, and the last bell before Christmas",
+      "headline": "U.N. votes oil embargo on Rhodesia",
+      "summary": "A cold gray Friday, the last day of school before Christmas break. A letter from Eddie finally reached Marge Lindqvist, and Irene Kowalski spent the afternoon baking for Saturday's Brownie sale. Marcus Freeman kept at his crystal radio, and light snow began at suppertime. The Strand put up a new picture on the marquee.",
+      "log": [
+        "Marge Lindqvist read a letter from Eddie at the kitchen table and read it twice.",
+        "Irene Kowalski baked trays of cookies at home for Saturday's Brownie bake sale.",
+        "Marcus Freeman tested his crystal radio and heard a faint, crackling voice.",
+        "Light snow began over Maple Hollow.",
+        "The Strand changed its marquee to The Russians Are Coming, the Russians Are Coming."
+      ]
+    },
+    {
+      "day": 6,
+      "date": "1966-12-17",
+      "title": "The Brownie bake sale, and the first Saturday of Christmas break",
+      "headline": "Surgeons transplant a pancreas in Minnesota",
+      "summary": "A bright, cold Saturday and the first day of Christmas break. Irene Kowalski and Susie sold cookies for the Brownie troop outside Garner's Market, and Grace Pike ran a last rehearsal for Sunday's pageant with Susie in a borrowed halo. The Courier carried the pancreas transplant in Minnesota, and the Strand kept its picture for a second night.",
+      "log": [
+        "Irene Kowalski set up the Brownie bake sale table at Garner's Market.",
+        "Susie Kowalski stood at the bake sale table and called out the price of a cookie.",
+        "Kids lined up at the Strand for the Saturday matinee of The Russians Are Coming, the Russians Are Coming.",
+        "Grace Pike led a last pageant rehearsal at First Methodist, with Susie trying on a halo.",
+        "Dorothy and Ray Whitaker's house went quiet while Linda watched Saturday night television."
+      ]
+    },
+    {
+      "day": 7,
+      "date": "1966-12-18",
+      "title": "The Christmas pageant at First Methodist",
+      "headline": "Colombian airliner crashes short of Bogota runway",
+      "summary": "A gray, cold Sunday with a few flurries in the afternoon. The Kowalski boy delivered the heavy Sunday paper, the town went to church at eleven, and in the evening First Methodist held its Christmas pageant, with Grace Pike at the organ and Susie Kowalski in her halo at last. The Courier carried a plane crash in Colombia, and families came home to watch television.",
+      "log": [
+        "Danny Kowalski delivered the heavy Sunday paper along Oak Street.",
+        "Rev. Arthur Pike preached from the pulpit at First Methodist.",
+        "Light flurries drifted over Maple Hollow.",
+        "Susie Kowalski and Loretta Freeman took their places at First Methodist for the Christmas pageant.",
+        "Grace Pike played the organ as the Christmas pageant began."
+      ]
+    },
+    {
+      "day": 8,
+      "date": "1966-12-19",
+      "title": "Gus asks about the plow, and a quiet Monday of break",
+      "headline": "U.N. approves treaty on outer space",
+      "summary": "A clear, hard-cold Monday, the second day of Christmas break with the snow still deep on the lawns. Gus Lindqvist walked over to Town Hall to ask Mayor Whitaker about plowing Oak Street, and the Kowalski and Whitaker boys spent the afternoon sledding in the park. The Courier carried the U.N. space treaty, and the town settled in for Monday night television.",
+      "log": [
+        "Gus Lindqvist walked over to Town Hall to ask Mayor Whitaker about plowing Oak Street.",
+        "Danny Kowalski and Bobby Whitaker took their sleds to the park.",
+        "Marcus Freeman tuned his crystal radio at home.",
+        "Families across Maple Hollow turned on the television for Monday night shows."
+      ]
+    }
+  ]
 }

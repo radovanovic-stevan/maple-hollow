@@ -1,0 +1,270 @@
+{
+  "day": 8,
+  "date": "1966-12-19",
+  "title": "Gus asks about the plow, and a quiet Monday of break",
+  "weather": {
+    "sky": "clear",
+    "high": 28,
+    "low": 12,
+    "snow": 0.75,
+    "snowfall": [],
+    "short": "clear, bright and cold",
+    "note": "A clear, hard-cold Monday with no new snow, so the lawns stayed white. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "U.N. approves treaty on outer space",
+    "sub": "The General Assembly adopted a pact that governs how nations may act on the Moon and other bodies in space."
+  },
+  "history": [
+    {
+      "text": "The United Nations General Assembly adopted the Outer Space Treaty, which governs what countries may do in space, on the Moon and on other planets.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The Army sent its new Mobile Riverine Force into combat in South Vietnam for the first time. The 2nd Brigade of the 9th Infantry Division arrived at Vung Tau.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Sunday, astronomers reviewing photographs from the Mount Lemmon Observatory spotted a new moon of Saturn, later named Epimetheus.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Bandleader Duke Ellington began recording The Far East Suite in New York City.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Still at the Strand on Monday. It was released in the U.S. on May 25, 1966.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "Iron Horse"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Rat Patrol"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "Felony Squad"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "Peyton Place"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "The Big Valley"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "CBS",
+      "show": "Gilligan's Island"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Run, Buddy, Run"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "The Lucy Show"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "CBS",
+      "show": "The Andy Griffith Show"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Family Affair"
+    },
+    {
+      "at": "22:00",
+      "end": "22:30",
+      "net": "CBS",
+      "show": "To Tell the Truth"
+    },
+    {
+      "at": "22:30",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "I've Got a Secret"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "NBC",
+      "show": "The Monkees"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "I Dream of Jeannie"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "The Roger Miller Show"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "The Road West"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "Run for Your Life"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Monday schedule. CBS's To Tell the Truth had replaced The Jean Arthur Show on December 12.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A clear, hard-cold Monday, the second day of Christmas break with the snow still deep on the lawns. Gus Lindqvist walked over to Town Hall to ask Mayor Whitaker about plowing Oak Street, and the Kowalski and Whitaker boys spent the afternoon sledding in the park. The Courier carried the U.N. space treaty, and the town settled in for Monday night television.",
+  "log": [
+    {
+      "at": "10:00",
+      "text": "Gus Lindqvist walked over to Town Hall to ask Mayor Whitaker about plowing Oak Street."
+    },
+    {
+      "at": "13:00",
+      "text": "Danny Kowalski and Bobby Whitaker took their sleds to the park."
+    },
+    {
+      "at": "15:30",
+      "text": "Marcus Freeman tuned his crystal radio at home."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Monday night shows."
+    }
+  ],
+  "talk": {
+    "gus": [
+      "Ray says the plow comes Wednesday, maybe. I'll believe it when I hear it."
+    ],
+    "ray": [
+      "The council will bring in the plow this week. I gave Gus my word."
+    ],
+    "danny": [
+      "Sledding all day. No school, no paper route trouble."
+    ],
+    "bobby": [
+      "The hill by the park is the best. Come on, Danny!"
+    ],
+    "marcus": [
+      "Still nothing on the radio today but static. Maybe tonight."
+    ],
+    "linda": [
+      "The Monkees are on at seven thirty. Don't talk during the songs."
+    ],
+    "susie": [
+      "Is it Christmas yet? Mom says six more days."
+    ],
+    "*": [
+      "The U.N. signed a paper about the Moon. Nobody owns it, says the Courier.",
+      "Clear and cold, a good day to stay near the stove.",
+      "{song} again on the radio. It does stick in your head.",
+      "Duke Ellington is cutting a record in New York, I read."
+    ]
+  },
+  "today": {
+    "gus": [
+      {
+        "at": "10:00",
+        "do": "Asking about the plow at Town Hall",
+        "steps": [
+          {
+            "go": "townhall",
+            "stay": 25,
+            "say": "What about Oak Street, Ray?"
+          },
+          {
+            "go": "work"
+          }
+        ]
+      }
+    ],
+    "danny": [
+      {
+        "at": "13:00",
+        "do": "Sledding at the park",
+        "steps": [
+          {
+            "go": "park",
+            "stay": 90,
+            "say": "Watch out, coming through!"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "bobby": [
+      {
+        "at": "13:00",
+        "do": "Sledding at the park",
+        "steps": [
+          {
+            "go": "park",
+            "stay": 90,
+            "say": "Bet I go farther!"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "marcus": [
+      {
+        "at": "15:30",
+        "do": "Tuning the crystal radio",
+        "steps": [
+          {
+            "go": "home@kids",
+            "stay": 60,
+            "say": "Come on, come on"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ]
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}

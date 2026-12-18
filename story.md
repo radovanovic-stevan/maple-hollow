@@ -3,6 +3,7 @@
 Notes that keep the days consistent. Updated by each daily run. Newest at the top of each list.
 
 ## Ongoing
+- Monday the 19th (clear, high 28, snow still about 0.75): Gus asked Mayor Whitaker at Town Hall about Oak Street; Ray promised the plow "this week, maybe Wednesday". Not done yet. Danny and Bobby went sledding. Susie is counting days to Christmas.
 - The Christmas pageant ran Sunday evening the 18th at First Methodist: Susie got her halo, Grace played the organ, Loretta's bathrobe shepherds held together. Gaines and Gil Harper came to watch. Done.
 - Snow on the ground about 0.75 after flurries on the 18th (gray, high 31). Oak Street is still not plowed; Gus is still waiting on the council.
 - CBS aired the new Grinch cartoon on the 18th; Linda's brother and half the town talked about it.
@@ -21,6 +22,7 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 8 (December 19, 1966): U.N. adopted the Outer Space Treaty; Mobile Riverine Force into combat. Gus at Town Hall, sledding, Marcus and his radio.
 - Day 7 (December 18, 1966): Colombian airliner crash near Bogota; Grinch special on CBS; Winchester Cathedral still number one. Church, flurries, pageant.
 - Day 6 (December 17, 1966): first pancreas transplant succeeded in Minnesota; Biosatellite I lost; Winchester Cathedral back at number one. Bake sale, last pageant rehearsal, first day of break.
 - Day 5 (December 16, 1966): U.N. oil embargo on Rhodesia. Eddie's letter arrived; Irene baked for the Saturday sale; last school day.
