@@ -1,0 +1,226 @@
+{
+  "day": 9,
+  "date": "1966-12-20",
+  "title": "Hank buys his lights, and the Antarctic summit",
+  "weather": {
+    "sky": "cloudy",
+    "high": 33,
+    "low": 19,
+    "snow": 0.72,
+    "snowfall": [
+      [
+        "18:00",
+        "20:00",
+        0.1
+      ]
+    ],
+    "short": "gray and cold, flurries at dusk",
+    "note": "A gray Tuesday just under freezing, with a few flurries at dusk. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Americans climb Antarctica's highest peak",
+    "sub": "Ten climbers reached the top of Mount Vinson, a peak that had never been climbed."
+  },
+  "history": [
+    {
+      "text": "Ten American climbers completed the first ascent of Mount Vinson, the highest peak in Antarctica, and planted the flags of the nations that signed the Antarctic Treaty.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "British Prime Minister Harold Wilson withdrew his earlier offers to Rhodesia's government and said Britain would grant independence only under majority rule.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Monday, the Army's new Mobile Riverine Force went into combat in South Vietnam for the first time.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Still at the Strand on Tuesday. It was released in the U.S. on May 25, 1966.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "Combat!"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Rounders"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "The Pruitts of Southampton"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "Love on a Rooftop"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "The Fugitive"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Daktari"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "CBS",
+      "show": "The Red Skelton Hour"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Petticoat Junction"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "CBS News Hour"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "The Girl from U.N.C.L.E."
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "Occasional Wife"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "NBC Tuesday Night at the Movies"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Tuesday schedule.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A gray, cold Tuesday, the third day of Christmas break, with the snow still lying deep and a few flurries at dusk. Hank Dobbs finally bought a string of lights at the hardware store, Irene Kowalski shopped at Garner's Market for the Christmas ham, and Marcus Freeman kept at his crystal radio. The Courier carried the news that ten Americans had climbed the highest peak in Antarctica.",
+  "log": [
+    {
+      "at": "10:30",
+      "text": "Irene Kowalski shopped at Garner's Market for the Christmas ham."
+    },
+    {
+      "at": "11:00",
+      "text": "Hank Dobbs bought a string of Christmas lights at the hardware store."
+    },
+    {
+      "at": "15:00",
+      "text": "Marcus Freeman tuned his crystal radio again at home."
+    },
+    {
+      "at": "18:00",
+      "text": "Light flurries drifted over Maple Hollow at dusk."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Tuesday night shows."
+    }
+  ],
+  "talk": {
+    "hank": [
+      "Hung nothing yet. These lights will go up Thursday, you watch."
+    ],
+    "irene": [
+      "Six bucks for a ham. Christmas costs more every year."
+    ],
+    "marcus": [
+      "Ten men on top of Antarctica. I'd like to hear a radio down there."
+    ],
+    "gus": [
+      "Wednesday, Ray said. We'll see about that plow."
+    ],
+    "susie": [
+      "Five more days. Dad says the snow will stay for Santa."
+    ],
+    "*": [
+      "Ten Americans climbed a mountain at the bottom of the world. Cold enough here for me.",
+      "Gray sky, flurries coming. Good night to stay in with the set.",
+      "{song} on the radio again. Same tune, every hour."
+    ]
+  },
+  "today": {
+    "irene": [
+      {
+        "at": "10:30",
+        "do": "Shopping for the Christmas ham",
+        "steps": [
+          {
+            "go": "market",
+            "stay": 25,
+            "say": "A good ham, please"
+          },
+          {
+            "go": "home",
+            "carry": "bag"
+          }
+        ]
+      }
+    ],
+    "hank": [
+      {
+        "at": "11:00",
+        "do": "Buying Christmas lights",
+        "steps": [
+          {
+            "go": "hardware:counter",
+            "stay": 20,
+            "say": "One string of lights, please"
+          },
+          {
+            "go": "home",
+            "carry": "lights",
+            "stay": 30
+          }
+        ]
+      }
+    ],
+    "marcus": [
+      {
+        "at": "15:00",
+        "do": "Tuning the crystal radio",
+        "steps": [
+          {
+            "go": "home@kids",
+            "stay": 60,
+            "say": "Any station down south?"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ]
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}
