@@ -1,0 +1,225 @@
+{
+  "day": 10,
+  "date": "1966-12-21",
+  "title": "The FCC clears ITT to buy ABC, and Ray calls the county about the plow",
+  "weather": {
+    "sky": "partly",
+    "high": 36,
+    "low": 24,
+    "snow": 0.7,
+    "snowfall": [],
+    "short": "bright breaks, a little melt at midday",
+    "note": "A partly sunny Wednesday just above freezing at midday, so the snow settled a little but stayed deep. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "FCC votes to let ITT buy ABC",
+    "sub": "The commission approved the merger of the telephone and electronics firm with the television network by a 4 to 3 vote."
+  },
+  "history": [
+    {
+      "text": "The Federal Communications Commission voted 4 to 3 to let International Telephone and Telegraph buy the American Broadcasting Company, including its television and radio networks.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "In Windsor, Ontario, a truck overturned and spilled about ten tons of sand onto a school bus, killing eight children between six and nine years old.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "France and West Germany signed an agreement that lets French troops stay in their old zone of West Germany, even though France has left NATO's military command.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Tuesday, a twin-engine plane carrying toy company founder Richard Dakin, his family and a crew of two vanished on a flight from California toward Baja California.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Still at the Strand on Wednesday. It was released in the U.S. on May 25, 1966.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "Batman"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Lost in Space"
+    },
+    {
+      "at": "19:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "The Virginian"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Monroes"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "The Beverly Hillbillies"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "The Man Who Never Was"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "CBS",
+      "show": "Green Acres"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "Bob Hope Presents the Chrysler Theatre"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "Peyton Place"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Gomer Pyle, U.S.M.C."
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "ABC Stage 67"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "The Danny Kaye Show"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "I Spy"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Wednesday schedule.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A partly sunny Wednesday, the fourth day of Christmas break, with the snow settling a little at midday but still deep. Mayor Ray Whitaker phoned the county garage about the Oak Street plow and got no firm date, Irene Kowalski baked Christmas cookies, and the choir met at First Methodist in the evening. The Courier carried the news that the FCC had cleared ITT to buy ABC.",
+  "log": [
+    {
+      "at": "10:00",
+      "text": "Mayor Ray Whitaker phoned the county garage from Town Hall to ask about plowing Oak Street."
+    },
+    {
+      "at": "14:00",
+      "text": "Irene Kowalski baked Christmas cookies in her kitchen."
+    },
+    {
+      "at": "15:30",
+      "text": "Gus Lindqvist helped a line of last-minute shoppers at the hardware store counter."
+    },
+    {
+      "at": "18:45",
+      "text": "The choir gathered at First Methodist for Wednesday practice."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Wednesday night shows."
+    }
+  ],
+  "talk": {
+    "ray": [
+      "The county says Thursday for the plow. I'm writing it down this time."
+    ],
+    "gus": [
+      "Thursday now, Ray says. I'll believe it when I hear the blade."
+    ],
+    "irene": [
+      "Three dozen cookies and not one left for the pan. Danny, hands off."
+    ],
+    "hank": [
+      "Lights go up tomorrow. The ladder is ready, my nerve is not."
+    ],
+    "susie": [
+      "Four more days. Is Santa's sleigh allowed on unplowed streets?"
+    ],
+    "marcus": [
+      "ABC is getting bought by a phone company. Does that mean free calls?"
+    ],
+    "*": [
+      "A telephone company is buying a television network. Funny world.",
+      "Sun came out for an hour. The snow thought about melting.",
+      "{song} again on the radio. I could hum it in my sleep."
+    ]
+  },
+  "today": {
+    "ray": [
+      {
+        "at": "10:00",
+        "do": "Phoning the county garage about the plow",
+        "steps": [
+          {
+            "go": "townhall@mayor:desk",
+            "stay": 45,
+            "say": "Any chance of a plow on Oak Street before Christmas?"
+          }
+        ]
+      }
+    ],
+    "irene": [
+      {
+        "at": "14:00",
+        "do": "Baking Christmas cookies",
+        "steps": [
+          {
+            "go": "home@kitchen:stove",
+            "stay": 60,
+            "say": "Three dozen, and the oven is still hot"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "gus": [
+      {
+        "at": "15:30",
+        "do": "Helping last-minute shoppers",
+        "steps": [
+          {
+            "go": "hardware:counter",
+            "stay": 90,
+            "say": "Tape, nails, a string of bulbs, coming up",
+            "chat": true
+          }
+        ]
+      }
+    ]
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}

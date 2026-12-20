@@ -3,6 +3,7 @@
 Notes that keep the days consistent. Updated by each daily run. Newest at the top of each list.
 
 ## Ongoing
+- Wednesday the 21st (partly sunny, high 36, snow about 0.7): Ray phoned the county garage; plow now promised for Thursday the 22nd (still not done). Irene baked cookies; Hank says lights go up Thursday. Choir practice in the evening.
 - Tuesday the 20th (gray, high 33, flurries at dusk, snow about 0.72): Hank Dobbs bought his first Christmas lights (says he will hang them Thursday); Irene bought the ham; Marcus keeps tuning the radio. Oak Street still unplowed; Ray said Wednesday.
 - Monday the 19th (clear, high 28, snow still about 0.75): Gus asked Mayor Whitaker at Town Hall about Oak Street; Ray promised the plow "this week, maybe Wednesday". Not done yet. Danny and Bobby went sledding. Susie is counting days to Christmas.
 - The Christmas pageant ran Sunday evening the 18th at First Methodist: Susie got her halo, Grace played the organ, Loretta's bathrobe shepherds held together. Gaines and Gil Harper came to watch. Done.
@@ -23,6 +24,7 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 10 (December 21, 1966): FCC approved ITT buying ABC; Windsor school bus accident. Ray's call about the plow, cookies, choir.
 - Day 9 (December 20, 1966): Americans completed first ascent of Mount Vinson; Wilson withdrew Rhodesia offers. Hank's lights, the ham, flurries.
 - Day 8 (December 19, 1966): U.N. adopted the Outer Space Treaty; Mobile Riverine Force into combat. Gus at Town Hall, sledding, Marcus and his radio.
 - Day 7 (December 18, 1966): Colombian airliner crash near Bogota; Grinch special on CBS; Winchester Cathedral still number one. Church, flurries, pageant.
