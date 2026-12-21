@@ -3,6 +3,7 @@
 Notes that keep the days consistent. Updated by each daily run. Newest at the top of each list.
 
 ## Ongoing
+- Thursday the 22nd (gray, high 32, snow about 0.68): plow did NOT come; county now says Friday morning. Gus waited at the corner. Hank Dobbs hung his lights (his house lit from the 22nd). Danny sledded.
 - Wednesday the 21st (partly sunny, high 36, snow about 0.7): Ray phoned the county garage; plow now promised for Thursday the 22nd (still not done). Irene baked cookies; Hank says lights go up Thursday. Choir practice in the evening.
 - Tuesday the 20th (gray, high 33, flurries at dusk, snow about 0.72): Hank Dobbs bought his first Christmas lights (says he will hang them Thursday); Irene bought the ham; Marcus keeps tuning the radio. Oak Street still unplowed; Ray said Wednesday.
 - Monday the 19th (clear, high 28, snow still about 0.75): Gus asked Mayor Whitaker at Town Hall about Oak Street; Ray promised the plow "this week, maybe Wednesday". Not done yet. Danny and Bobby went sledding. Susie is counting days to Christmas.
@@ -17,13 +18,14 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - Marcus Freeman's crystal radio picked up a faint voice on the 16th.
 - Snow on the ground is about 0.7, a clear cold day on the 17th (high 29). Oak Street is still not plowed.
 - Walt Disney died on the 15th; the town talked about it, Susie asked about angels.
-- The Strand is showing The Russians Are Coming, the Russians Are Coming (from December 16). Next change-over Friday the 23rd. Principal Gaines checked the school on the 17th; the building is closed for break.
+- The Strand is showing The Russians Are Coming, the Russians Are Coming (from December 16). Next change-over Friday the 23rd (pick a real film out at least four weeks). Principal Gaines checked the school on the 17th; the building is closed for break.
 
 ## Coming up
 - Saturday, December 24: Christmas Eve service at 11 p.m.
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 11 (December 22, 1966): Rhodesia's Smith says ties to Britain are cut; Greek government change; Lucy Burns died. Hank's lights, the missing plow.
 - Day 10 (December 21, 1966): FCC approved ITT buying ABC; Windsor school bus accident. Ray's call about the plow, cookies, choir.
 - Day 9 (December 20, 1966): Americans completed first ascent of Mount Vinson; Wilson withdrew Rhodesia offers. Hank's lights, the ham, flurries.
 - Day 8 (December 19, 1966): U.N. adopted the Outer Space Treaty; Mobile Riverine Force into combat. Gus at Town Hall, sledding, Marcus and his radio.

@@ -1,0 +1,227 @@
+{
+  "day": 11,
+  "date": "1966-12-22",
+  "title": "Rhodesia breaks with Britain, and Hank hangs his lights",
+  "weather": {
+    "sky": "cloudy",
+    "high": 32,
+    "low": 22,
+    "snow": 0.68,
+    "snowfall": [],
+    "short": "gray and still, no melt to speak of",
+    "note": "A gray Thursday hovering around freezing, so the snow stayed deep. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Smith says Rhodesia cut from Britain",
+    "sub": "On the eve of a British trade ban, the prime minister said the U.N. sanctions vote left his country outside British control."
+  },
+  "history": [
+    {
+      "text": "On the eve of Britain's trade ban, Rhodesian Prime Minister Ian Smith said the U.N. sanctions vote meant Rhodesia was no longer under British control and no longer a member of the Commonwealth.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "King Constantine II of Greece swore in Ioannis Paraskevopoulos as prime minister a day after the government collapsed, then announced by radio that new elections would be held in May.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "NASA's George Mueller advised that a planned orbiting workshop in space use an air mix of 69 percent oxygen and 31 percent nitrogen, while Apollo capsules keep pure oxygen.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Lucy Burns, who helped win women the right to vote as a co-founder of the National Woman's Party, died at 87.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "The Russians Are Coming, the Russians Are Coming",
+    "note": "Still at the Strand on Thursday. It was released in the U.S. on May 25, 1966.",
+    "source": "https://en.wikipedia.org/wiki/The_Russians_Are_Coming,_the_Russians_Are_Coming"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "Batman"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "F Troop"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Dating Game"
+    },
+    {
+      "at": "21:00",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "Bewitched"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "That Girl"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "Hawk"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "Jericho"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "My Three Sons"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "CBS Thursday Night Movie"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Daniel Boone"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "NBC",
+      "show": "Star Trek"
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "The Hero"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "The Dean Martin Show"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Thursday schedule.",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A gray, still Thursday, the fifth day of Christmas break, with the snow lying deep and no melt. Gus Lindqvist stood at the corner listening for the county plow that Ray Whitaker had been promised, and it did not come. Hank Dobbs finally hung his Christmas lights after his mail route, the last house on Maple Street to light up. The Courier carried the news that Rhodesia's prime minister said his country was cut loose from Britain.",
+  "log": [
+    {
+      "at": "09:30",
+      "text": "Gus Lindqvist stood at the corner of Oak Street, listening for the county plow."
+    },
+    {
+      "at": "10:30",
+      "text": "Danny Kowalski took his sled to the park."
+    },
+    {
+      "at": "17:00",
+      "text": "Hank Dobbs hung his string of Christmas lights outside his cottage after his mail route."
+    },
+    {
+      "at": "18:45",
+      "text": "Hank Dobbs went to Rossi's Diner for pie."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Thursday night shows."
+    }
+  ],
+  "talk": {
+    "ray": [
+      "County garage says Friday morning now. I've stopped writing it down."
+    ],
+    "gus": [
+      "No blade yet. Friday, Ray says. Santa will have to walk Oak Street."
+    ],
+    "hank": [
+      "Ladder, lights, and a prayer. If I fall, tell Sal to save the pie."
+    ],
+    "danny": [
+      "The park hill is slick as glass. Best sledding all week."
+    ],
+    "susie": [
+      "Three more days. Do reindeer mind snow on the roof?"
+    ],
+    "irene": [
+      "The cookies are for Christmas, Danny. Not for Thursday."
+    ],
+    "*": [
+      "Rhodesia says it's out from under Britain. Faraway trouble, but it's in the paper.",
+      "Gray as a nickel out there, and the snow isn't going anywhere.",
+      "{song} again. Somebody tell the radio there's other music."
+    ]
+  },
+  "today": {
+    "gus": [
+      {
+        "at": "09:30",
+        "do": "Listening for the county plow",
+        "steps": [
+          {
+            "go": "corner",
+            "stay": 25,
+            "say": "Not a blade in sight"
+          }
+        ]
+      }
+    ],
+    "danny": [
+      {
+        "at": "10:30",
+        "do": "Sledding in the park",
+        "steps": [
+          {
+            "go": "park",
+            "stay": 60,
+            "say": "Look out below"
+          }
+        ]
+      }
+    ],
+    "hank": [
+      {
+        "at": "17:00",
+        "do": "Hanging his Christmas lights",
+        "steps": [
+          {
+            "go": "maplewalk",
+            "carry": "lights",
+            "stay": 40,
+            "say": "Straight, you crooked thing"
+          },
+          {
+            "go": "home:armchair",
+            "carry": null,
+            "stay": 30
+          }
+        ]
+      }
+    ]
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}
