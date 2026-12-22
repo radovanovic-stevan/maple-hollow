@@ -1,0 +1,212 @@
+{
+  "day": 12,
+  "date": "1966-12-23",
+  "title": "A Navy destroyer is hit off North Vietnam, and Born Free opens at the Strand",
+  "weather": {
+    "sky": "partly",
+    "high": 34,
+    "low": 24,
+    "snow": 0.67,
+    "snowfall": [],
+    "short": "thin sun, just a trace of melt",
+    "note": "A partly sunny Friday right around freezing, so the snow settled a little. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Destroyer hit by North Vietnam guns",
+    "sub": "The USS O'Brien became the first American ship struck by shore batteries, with two sailors killed and four wounded."
+  },
+  "history": [
+    {
+      "text": "The destroyer USS O'Brien became the first American ship hit by shells from North Vietnamese shore batteries. Two crewmen were killed and four were wounded.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "In Yugoslavia, police broke up a student meeting against the war in Vietnam. Several students were beaten and 17 were given one-month jail terms.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Britain's pop show Ready Steady Go! aired its last episode, with The Who as the closing act.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Thursday, NASA's George Mueller advised that a planned orbiting workshop use an air mix of 69 percent oxygen and 31 percent nitrogen.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 17, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Born Free",
+    "note": "New at the Strand tonight, replacing The Russians Are Coming, the Russians Are Coming. It was released in the U.S. on June 22, 1966.",
+    "source": "https://en.wikipedia.org/wiki/Born_Free_(film)"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "The Green Hornet"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The Time Tunnel"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "ABC",
+      "show": "The Milton Berle Show"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "12 O'Clock High"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "The Wild Wild West"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "Hogan's Heroes"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "The CBS Friday Night Movie"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Tarzan"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "NBC",
+      "show": "The Man from U.N.C.L.E."
+    },
+    {
+      "at": "21:30",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "T.H.E. Cat"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "Laredo"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Friday schedule (fall lineup).",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A thin-sun Friday, the sixth day of Christmas break and the last shopping day before Christmas Eve. Gus Lindqvist went back to the corner to wait for the county plow, and Ray Whitaker said the garage had sworn it would come today. Irene Kowalski shopped at Garner's Market for the last of the Christmas dinner. The Strand changed its picture to Born Free, and the Courier carried the news that a Navy destroyer had been hit off North Vietnam.",
+  "log": [
+    {
+      "at": "09:00",
+      "text": "Gus Lindqvist went back to the corner of Oak Street to wait for the county plow."
+    },
+    {
+      "at": "10:30",
+      "text": "Irene Kowalski shopped at Garner's Market for the last of the Christmas dinner."
+    },
+    {
+      "at": "14:00",
+      "text": "Danny Kowalski took his sled to the park for the last Friday of the year."
+    },
+    {
+      "at": "18:00",
+      "text": "Stan Novak sold tickets for Born Free at the Strand."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Friday night shows."
+    }
+  ],
+  "talk": {
+    "gus": [
+      "Ray swears Friday. I have been swearing at it since Monday."
+    ],
+    "ray": [
+      "The garage says before noon. I said that last time, too."
+    ],
+    "irene": [
+      "Cranberries, sweet potatoes, and one more look at the ham. Then I am done."
+    ],
+    "danny": [
+      "Born Free at the Strand. Mom says we can go Sunday after dinner."
+    ],
+    "susie": [
+      "Tomorrow is Christmas Eve! Then it is Christmas!"
+    ],
+    "hank": [
+      "Folks at the Strand lined up early. My lights are still on, so I am not worried."
+    ],
+    "*": [
+      "A Navy ship got hit off North Vietnam. I hope those boys are all right.",
+      "Friday already. Where did the week go?",
+      "Born Free at the Strand. Lions in the snow, I suppose."
+    ]
+  },
+  "today": {
+    "gus": [
+      {
+        "at": "09:00",
+        "do": "Waiting for the county plow",
+        "steps": [
+          {
+            "go": "corner",
+            "stay": 30,
+            "say": "Any minute now, Ray says"
+          }
+        ]
+      }
+    ],
+    "irene": [
+      {
+        "at": "10:30",
+        "do": "Last Christmas shopping at the market",
+        "steps": [
+          {
+            "go": "market",
+            "stay": 40,
+            "say": "Cranberries, sweet potatoes, one more bag of flour"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "danny": [
+      {
+        "at": "14:00",
+        "do": "Sledding in the park",
+        "steps": [
+          {
+            "go": "park",
+            "stay": 60,
+            "say": "One more run before Christmas"
+          }
+        ]
+      }
+    ]
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}
