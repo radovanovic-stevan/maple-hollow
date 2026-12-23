@@ -1,0 +1,312 @@
+{
+  "day": 13,
+  "date": "1966-12-24",
+  "title": "A Christmas truce begins in Vietnam, and Maple Hollow goes to the late service",
+  "weather": {
+    "sky": "cloudy",
+    "high": 31,
+    "low": 21,
+    "snow": 0.69,
+    "snowfall": [
+      [
+        "17:00",
+        "19:00",
+        0.2
+      ]
+    ],
+    "short": "gray, with flurries at suppertime",
+    "note": "A gray Christmas Eve a little below freezing, with a few flurries around suppertime that added a dusting. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Christmas truce starts in Vietnam",
+    "sub": "The 48-hour holiday cease-fire began at 7 a.m. Saigon time, and five hours later Viet Cong guerrillas fired on Australian troops near Saigon."
+  },
+  "history": [
+    {
+      "text": "A 48-hour Christmas truce began in Vietnam at 7 a.m. local time. Five hours later, Viet Cong guerrillas fired on Australian troops near Saigon, and several more incidents followed.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The Soviet probe Luna 13 made a soft landing on the Moon in the Ocean of Storms. Its two rods showed that the lunar soil could hold up a large crewed spacecraft.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "A cargo plane flying from Japan fell short of the runway at Da Nang, South Vietnam, and crashed into a civilian neighborhood. More than 125 people were killed.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "Pope Paul VI spent Christmas Eve in Florence, 50 days after the Arno flood. He prayed at Santa Croce and said Midnight Mass at the cathedral.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "On Friday, a shore battery in North Vietnam hit the destroyer USS O'Brien, the first American ship struck that way. Two sailors were killed and four were wounded.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 24, 1966, the Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Born Free",
+    "note": "Still at the Strand on Christmas Eve. It was released in the U.S. on June 22, 1966.",
+    "source": "https://en.wikipedia.org/wiki/Born_Free_(film)"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "ABC",
+      "show": "Shane"
+    },
+    {
+      "at": "20:30",
+      "end": "21:30",
+      "net": "ABC",
+      "show": "The Lawrence Welk Show"
+    },
+    {
+      "at": "21:30",
+      "end": "22:30",
+      "net": "ABC",
+      "show": "The Hollywood Palace"
+    },
+    {
+      "at": "22:30",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "ABC Scope"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "CBS",
+      "show": "The Jackie Gleason Show"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "Pistols 'n' Petticoats"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "Mission: Impossible"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "Gunsmoke"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "NBC",
+      "show": "Flipper"
+    },
+    {
+      "at": "20:00",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Please Don't Eat the Daisies"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "Get Smart"
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "NBC Saturday Night at the Movies"
+    }
+  ],
+  "tvNote": "Eastern time, from the networks' 1966-67 Saturday schedule (fall lineup).",
+  "tvSource": "https://en.wikipedia.org/wiki/1966%E2%80%9367_United_States_network_television_schedule",
+  "summary": "A cloudy Christmas Eve Saturday with light flurries at suppertime and the snow still deep. Gus Lindqvist closed the hardware store early, and by late evening the town had turned toward First Methodist. Principal Gaines looked in on the empty school, and Gus and Marge Lindqvist drove over for the 11 p.m. service. The Courier carried the news that a holiday truce had begun in Vietnam.",
+  "log": [
+    {
+      "at": "10:00",
+      "text": "Principal Gaines drove over from Mansfield to check the school furnace over the holiday."
+    },
+    {
+      "at": "15:00",
+      "text": "Gus Lindqvist closed the hardware store early for Christmas Eve."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Saturday night shows."
+    },
+    {
+      "at": "22:40",
+      "text": "Gus and Marge Lindqvist drove to First Methodist for the late service."
+    },
+    {
+      "at": "23:00",
+      "text": "Rev. Arthur Pike began the Christmas Eve service in the candlelit church."
+    }
+  ],
+  "talk": {
+    "gus": [
+      "Closing at three. Christmas Eve is for family, and nails can wait."
+    ],
+    "marge": [
+      "A truce in Vietnam. Two days of quiet. Lord, let it hold for Eddie."
+    ],
+    "arthur": [
+      "Eleven o'clock, candles, and the whole town in one room. My favorite hour of the year."
+    ],
+    "ray": [
+      "The plow finally came through before dawn. Nobody believed it either."
+    ],
+    "susie": [
+      "Tonight is Christmas Eve! I am going to stay awake and hear the sleigh."
+    ],
+    "danny": [
+      "Flurries again. Good enough for a white Christmas, right?"
+    ],
+    "irene": [
+      "Ham is ready, pie is cooling. Everyone out of my kitchen."
+    ],
+    "*": [
+      "A truce in Vietnam for Christmas. I hope it holds.",
+      "The Russians landed something on the Moon. Imagine that, on Christmas Eve.",
+      "{song} on the radio one more time. Still catchy, I'll admit.",
+      "Merry Christmas Eve, neighbor."
+    ]
+  },
+  "today": {
+    "gus": [
+      {
+        "at": "15:00",
+        "do": "Closing the hardware store early for Christmas Eve",
+        "steps": [
+          {
+            "drive": "home"
+          },
+          {
+            "go": "home:sofa",
+            "stay": 20,
+            "say": "Merry Christmas, Marge"
+          }
+        ]
+      },
+      {
+        "at": "17:30",
+        "skip": true
+      },
+      {
+        "at": "22:00",
+        "skip": true
+      },
+      {
+        "at": "22:40",
+        "do": "Driving to the Christmas Eve service",
+        "steps": [
+          {
+            "drive": "lot:church",
+            "with": [
+              "marge"
+            ]
+          },
+          {
+            "go": "church:pew",
+            "carry": null,
+            "stay": 55,
+            "say": "Pray for our boy"
+          }
+        ]
+      }
+    ],
+    "marge": [
+      {
+        "at": "22:00",
+        "skip": true
+      },
+      {
+        "at": "22:40",
+        "do": "Riding to the Christmas Eve service",
+        "steps": [
+          {
+            "ride": "gus"
+          },
+          {
+            "go": "church:chair",
+            "stay": 55,
+            "say": "♪ Silent night, holy night"
+          }
+        ]
+      }
+    ],
+    "arthur": [
+      {
+        "at": "22:00",
+        "skip": true
+      },
+      {
+        "at": "22:30",
+        "do": "Greeting the congregation for the Christmas Eve service",
+        "steps": [
+          {
+            "go": "churchsteps",
+            "stay": 25,
+            "carry": null,
+            "say": "Welcome, welcome, and Merry Christmas"
+          },
+          {
+            "go": "church:pulpit",
+            "stay": 55,
+            "say": "For unto us a child is born"
+          }
+        ]
+      }
+    ],
+    "gaines": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home in Mansfield",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "10:00",
+          "do": "Checking the school furnace over the holiday",
+          "steps": [
+            {
+              "drive": "lot:main",
+              "near": "school"
+            },
+            {
+              "go": "school@hall:bench",
+              "stay": 25,
+              "say": "Furnace is holding. Merry Christmas to the empty halls"
+            },
+            {
+              "go": "school@classB:tdesk",
+              "stay": 25,
+              "carry": "books"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}

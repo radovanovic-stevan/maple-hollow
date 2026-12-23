@@ -3,6 +3,7 @@
 Notes that keep the days consistent. Updated by each daily run. Newest at the top of each list.
 
 ## Ongoing
+- Saturday the 24th, Christmas Eve (cloudy, high 31, flurries 5 to 7 p.m., snow about 0.69): Ray says the plow finally came through before dawn (Oak Street plowed, thread closed). Gus closed the hardware store at 3. The 11 p.m. service: Rev. Pike, Grace on the organ, Gus and Marge attending. A holiday truce began in Vietnam; Marge hopes it holds for Eddie.
 - Friday the 23rd (partly sunny, high 34, snow about 0.67): county garage promised the plow for Friday again; Gus waited at the corner (outcome left open, plow still not seen). The Strand changed to Born Free. Irene finished the Christmas shopping.
 - Thursday the 22nd (gray, high 32, snow about 0.68): plow did NOT come; county now says Friday morning. Gus waited at the corner. Hank Dobbs hung his lights (his house lit from the 22nd). Danny sledded.
 - Wednesday the 21st (partly sunny, high 36, snow about 0.7): Ray phoned the county garage; plow now promised for Thursday the 22nd (still not done). Irene baked cookies; Hank says lights go up Thursday. Choir practice in the evening.
@@ -22,10 +23,10 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - The Strand shows Born Free from Friday December 23. Next change-over Friday the 30th (pick a real film out at least four weeks). Principal Gaines checked the school on the 17th; the building is closed for break.
 
 ## Coming up
-- Saturday, December 24: Christmas Eve service at 11 p.m.
 - Sunday, December 25: Christmas Day (holiday).
 
 ## Done
+- Day 13 (December 24, 1966): Christmas truce began in Vietnam; Luna 13 landed on the Moon. Gus closed early, Gaines checked the school, Christmas Eve service at 11.
 - Day 12 (December 23, 1966): USS O'Brien hit by North Vietnamese shore guns; Ready Steady Go! ended. Gus at the corner, Irene's last shopping, Born Free opens.
 - Day 11 (December 22, 1966): Rhodesia's Smith says ties to Britain are cut; Greek government change; Lucy Burns died. Hank's lights, the missing plow.
 - Day 10 (December 21, 1966): FCC approved ITT buying ABC; Windsor school bus accident. Ray's call about the plow, cookies, choir.
