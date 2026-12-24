@@ -3,6 +3,7 @@
 Notes that keep the days consistent. Updated by each daily run. Newest at the top of each list.
 
 ## Ongoing
+- Sunday the 25th, Christmas Day (partly sunny, high 30, snow about 0.69, a white Christmas): Susie and Danny opened presents early (Danny got a new sled, Susie a doll named Holly, Marcus a book of radio circuits); Irene's ham; church at eleven; Hank walked to the town tree. Paper: the truce saw scattered fire; Marge keeps hoping it holds. Oak Street is plowed.
 - Saturday the 24th, Christmas Eve (cloudy, high 31, flurries 5 to 7 p.m., snow about 0.69): Ray says the plow finally came through before dawn (Oak Street plowed, thread closed). Gus closed the hardware store at 3. The 11 p.m. service: Rev. Pike, Grace on the organ, Gus and Marge attending. A holiday truce began in Vietnam; Marge hopes it holds for Eddie.
 - Friday the 23rd (partly sunny, high 34, snow about 0.67): county garage promised the plow for Friday again; Gus waited at the corner (outcome left open, plow still not seen). The Strand changed to Born Free. Irene finished the Christmas shopping.
 - Thursday the 22nd (gray, high 32, snow about 0.68): plow did NOT come; county now says Friday morning. Gus waited at the corner. Hank Dobbs hung his lights (his house lit from the 22nd). Danny sledded.
@@ -23,9 +24,10 @@ Notes that keep the days consistent. Updated by each daily run. Newest at the to
 - The Strand shows Born Free from Friday December 23. Next change-over Friday the 30th (pick a real film out at least four weeks). Principal Gaines checked the school on the 17th; the building is closed for break.
 
 ## Coming up
-- Sunday, December 25: Christmas Day (holiday).
+- Monday, December 26: back to an ordinary break day (school stays closed through Jan 2). The Strand changes over Friday the 30th (pick a real film out at least four weeks).
 
 ## Done
+- Day 14 (December 25, 1966): Christmas truce marked by scattered fire; Salisbury's Hanoi report in the Times. Presents, church, Irene's ham, Hank at the town tree.
 - Day 13 (December 24, 1966): Christmas truce began in Vietnam; Luna 13 landed on the Moon. Gus closed early, Gaines checked the school, Christmas Eve service at 11.
 - Day 12 (December 23, 1966): USS O'Brien hit by North Vietnamese shore guns; Ready Steady Go! ended. Gus at the corner, Irene's last shopping, Born Free opens.
 - Day 11 (December 22, 1966): Rhodesia's Smith says ties to Britain are cut; Greek government change; Lucy Burns died. Hank's lights, the missing plow.

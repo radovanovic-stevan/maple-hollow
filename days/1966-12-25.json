@@ -1,0 +1,376 @@
+{
+  "day": 14,
+  "date": "1966-12-25",
+  "title": "Christmas morning on Oak Street, and a truce that did not stay quiet",
+  "kind": "holiday",
+  "weather": {
+    "sky": "partly",
+    "high": 30,
+    "low": 20,
+    "snow": 0.69,
+    "snowfall": [],
+    "short": "thin sun, cold and white",
+    "note": "A cold Christmas Day with thin sun, and the snow from the week stayed on the ground, so the town had its white Christmas. The weather in Maple Hollow is made up; everything under \"In the news\" is real."
+  },
+  "paper": {
+    "headline": "Christmas truce marked by scattered fire",
+    "sub": "The 48-hour cease-fire in Vietnam began Saturday morning, and within five hours Viet Cong fighters fired on Australian troops near Saigon."
+  },
+  "history": [
+    {
+      "text": "On Saturday, a 48-hour Christmas truce began in Vietnam. Within five hours, Viet Cong fighters fired on Australian troops near Saigon, and other incidents followed.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The New York Times printed a report from Hanoi by editor Harrison Salisbury. He wrote that American bombing had caused considerable civilian casualties, which was not the impression given by U.S. communiques.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "A fire aboard the British fishing trawler St. Finbarr killed 11 crewmen about 100 miles off Newfoundland and Labrador. A sister ship rescued 14 others.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "In China, Red Guards arrested Peng Dehuai, the former defense minister who had been pushed out in 1959.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    },
+    {
+      "text": "The Angolan group UNITA carried out its first guerrilla attack on Portuguese colonial rule, raiding a town along the Benguela railway.",
+      "source": "https://en.wikipedia.org/wiki/December_1966"
+    }
+  ],
+  "radio": {
+    "song": "Winchester Cathedral",
+    "artist": "The New Vaudeville Band",
+    "note": "Number one on the Billboard Hot 100 dated December 24, 1966, the most recent Saturday chart.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1966"
+  },
+  "movie": {
+    "title": "Born Free",
+    "note": "Still at the Strand on Christmas Day. It was released in the U.S. on June 22, 1966.",
+    "source": "https://en.wikipedia.org/wiki/Born_Free_(film)"
+  },
+  "tv": [
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "ABC",
+      "show": "The Dangerous Christmas of Red Riding Hood"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "ABC",
+      "show": "The F.B.I."
+    },
+    {
+      "at": "21:00",
+      "end": "23:00",
+      "net": "ABC",
+      "show": "The ABC Sunday Night Movie: The Dangerous Days of Kiowa Jones"
+    },
+    {
+      "at": "19:30",
+      "end": "20:00",
+      "net": "CBS",
+      "show": "It's About Time"
+    },
+    {
+      "at": "20:00",
+      "end": "21:00",
+      "net": "CBS",
+      "show": "The Ed Sullivan Show"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "CBS",
+      "show": "The Garry Moore Show"
+    },
+    {
+      "at": "22:00",
+      "end": "22:30",
+      "net": "CBS",
+      "show": "Candid Camera"
+    },
+    {
+      "at": "22:30",
+      "end": "23:00",
+      "net": "CBS",
+      "show": "What's My Line?"
+    },
+    {
+      "at": "19:30",
+      "end": "20:30",
+      "net": "NBC",
+      "show": "Walt Disney's Wonderful World of Color"
+    },
+    {
+      "at": "20:30",
+      "end": "21:00",
+      "net": "NBC",
+      "show": "Hey, Landlord"
+    },
+    {
+      "at": "21:00",
+      "end": "22:00",
+      "net": "NBC",
+      "show": "Bonanza"
+    },
+    {
+      "at": "22:00",
+      "end": "23:00",
+      "net": "NBC",
+      "show": "The Andy Williams Show"
+    }
+  ],
+  "tvNote": "Eastern time. A Twin Cities listing for Christmas night (Central time, shifted one hour) shows the regular Sunday lineup, except that ABC ran a Christmas cartoon special in its first hour and a different movie.",
+  "tvSource": "https://www.itsabouttv.com/2016/12/whats-on-tv-sunday-december-25-1966.html",
+  "summary": "A cold, white Christmas Day with thin sun. The Kowalski children opened their presents early, Rev. Pike held the Christmas service at eleven, and Irene put a ham on the table for the family. Hank Dobbs, with no mail to carry, walked out to see the town tree in the park. The Courier said the holiday truce in Vietnam had already seen scattered fire, and Marge Lindqvist kept hoping it would hold for Eddie.",
+  "log": [
+    {
+      "at": "06:20",
+      "text": "Danny Kowalski delivered the Christmas morning paper along Oak Street."
+    },
+    {
+      "at": "07:30",
+      "text": "Susie and Danny Kowalski opened their presents by the tree."
+    },
+    {
+      "at": "10:30",
+      "text": "Rev. Arthur Pike led the Christmas service at First Methodist."
+    },
+    {
+      "at": "11:45",
+      "text": "Irene Kowalski put the Christmas ham in the oven."
+    },
+    {
+      "at": "15:00",
+      "text": "Hank Dobbs walked to the park to look at the town Christmas tree."
+    },
+    {
+      "at": "19:30",
+      "text": "Families across Maple Hollow turned on the television for Sunday night shows."
+    }
+  ],
+  "talk": {
+    "susie": [
+      "Santa ate the cookies. There are crumbs. I checked.",
+      "I got a doll with real hair. I named her Holly."
+    ],
+    "danny": [
+      "A new sled. I can't wait to try it, but Mom says after dinner."
+    ],
+    "irene": [
+      "The ham is in. Nobody touch the pie until after church."
+    ],
+    "frank": [
+      "Merry Christmas, Irene. Best ham in Madison County."
+    ],
+    "marge": [
+      "Gus read Eddie's last letter again this morning. I pray the truce holds, whatever the paper says."
+    ],
+    "gus": [
+      "No customers today. Even the hardware store takes Christmas."
+    ],
+    "arthur": [
+      "Merry Christmas. Peace on earth, good will to men."
+    ],
+    "grace": [
+      "The organ was in good voice this morning."
+    ],
+    "hank": [
+      "Not a letter to deliver all day. Not a one. Best day of the year."
+    ],
+    "marcus": [
+      "I got a book of radio circuits. Now I can fix my crystal set properly."
+    ],
+    "*": [
+      "Merry Christmas, neighbor.",
+      "The truce got off to a shaky start, says the paper. I hope it settles down.",
+      "A Times man went to Hanoi and wrote about the bombing. That's a hard one to read on Christmas.",
+      "{song} on the radio, even on Christmas Day.",
+      "White Christmas, just like the song. Not that I'm complaining."
+    ]
+  },
+  "today": {
+    "susie": [
+      {
+        "at": "07:30",
+        "do": "Opening presents under the tree",
+        "steps": [
+          {
+            "go": "home@living",
+            "stay": 40,
+            "carry": "present",
+            "say": "Santa came"
+          },
+          {
+            "go": "home:table",
+            "stay": 25,
+            "carry": null,
+            "say": "Can we eat now"
+          }
+        ]
+      }
+    ],
+    "danny": [
+      {
+        "at": "07:30",
+        "do": "Opening presents under the tree",
+        "steps": [
+          {
+            "go": "home@living",
+            "stay": 40,
+            "carry": "present",
+            "say": "A new sled"
+          },
+          {
+            "go": "home:table",
+            "stay": 25,
+            "carry": null,
+            "say": "Thanks, Mom and Dad"
+          }
+        ]
+      }
+    ],
+    "irene": [
+      {
+        "at": "11:45",
+        "do": "Putting the Christmas ham in the oven",
+        "steps": [
+          {
+            "go": "home:stove",
+            "stay": 50,
+            "say": "Ham, sweet potatoes, and the good pie"
+          },
+          {
+            "go": "home:table",
+            "stay": 45,
+            "say": "Merry Christmas, everyone"
+          }
+        ]
+      }
+    ],
+    "hank": [
+      {
+        "at": "15:00",
+        "do": "Walking over to see the town tree",
+        "steps": [
+          {
+            "go": "tree",
+            "stay": 20,
+            "say": "Best tree in the county"
+          },
+          {
+            "go": "home"
+          }
+        ]
+      }
+    ],
+    "stan": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "13:30",
+          "do": "Opening the Strand for a Christmas afternoon show",
+          "steps": [
+            {
+              "drive": "curb:strand"
+            },
+            {
+              "go": "strand:window",
+              "stay": 120,
+              "say": "Born Free, folks. Merry Christmas"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    },
+    "gaines": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "At home in Mansfield",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "10:30",
+          "do": "Coming to the Christmas service",
+          "steps": [
+            {
+              "drive": "lot:church"
+            },
+            {
+              "go": "church:pew",
+              "stay": 70,
+              "say": "A blessed Christmas to you all"
+            },
+            {
+              "go": "churchsteps",
+              "stay": 10,
+              "say": "Merry Christmas, Reverend"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    },
+    "gil": {
+      "replace": true,
+      "entries": [
+        {
+          "at": "00:00",
+          "do": "His day off",
+          "steps": [
+            {
+              "drive": "away"
+            }
+          ]
+        },
+        {
+          "at": "10:30",
+          "do": "Coming to the Christmas service",
+          "steps": [
+            {
+              "drive": "lot:church"
+            },
+            {
+              "go": "church:pew",
+              "stay": 70
+            },
+            {
+              "go": "churchsteps",
+              "stay": 10,
+              "say": "Merry Christmas, folks"
+            },
+            {
+              "drive": "away"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "school": false,
+  "visitors": [],
+  "world": {}
+}
